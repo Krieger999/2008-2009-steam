@@ -18,14 +18,36 @@
     "RootColors": "colors.css",
     "UseDefaultPatches": true,
     "Patches": [
-        {
-            "MatchRegexString": ".*",
-            "TargetCss": "avatars.css"
-        },
-        {
-            "MatchRegexString": "^notificationtoasts_",
-            "TargetCss": "notifications.custom.css"
-        }
+    {
+        "MatchRegexString": ".*",
+        "TargetCss": "avatars.css"
+    },
+    {
+        "MatchRegexString": "^Steam$",
+        "TargetCss": "libraryroot.custom.css",
+        "TargetJs": "libraryroot.custom.js"
+    },
+    {
+        "MatchRegexString": "^OverlayBrowser_Browser$",
+        "TargetCss": "libraryroot.custom.css",
+        "TargetJs": "libraryroot.custom.js"
+    },
+    {
+        "MatchRegexString": "^notificationtoasts_",
+        "TargetCss": "notifications.custom.css"
+    },
+    {
+        "MatchRegexString": ".friendsui-container",
+        "TargetCss": "friends.custom.css",
+        "TargetJs": "friends.custom.js"
+    },
+    {
+        "MatchRegexString": "^Steam Big Picture Mode$",
+        "TargetCss": "bigpicture.custom.css",
+        "TargetJs": "bigpicture.custom.js"
+    }
+],
+"Steam-WebKit": "webkit.css",
     ],
     "Conditions": {
         "Library layout": {
