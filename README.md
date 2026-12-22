@@ -4,18 +4,16 @@ A Millennium theme that gives the current Steam client its flat olive 2008-2009 
 The goal is a total overhaul from the modern look to the older 2008-2009 steam client look.
 
 ## Install
-1. Copy the `steam-classic-09` folder into `Steam/steamui/skins/`.
+1. Copy the `steam-classic-09` folder into `Steam/millenium/themes/`.
 2. In Steam, open Millennium's Themes page and select **Steam Classic 09**.
-3. Allow JavaScript for the theme if asked. It adds the News / Friends / Servers / Settings / Support
-   dock and your account name in the title bar. Everything else is CSS.
+3. Allow JavaScript for the theme if asked. It adds the News / Friends / Servers / Settings / Support dock and your account name in the title bar. Everything else is CSS.
 
 ## Store product pages
-Game pages use a three-column 2008-2009 layout. `webkit.js` adds the search box and Browse Games column
-and hides the modern store menu. If the script is off, the menu stays and the rest still works.
+Game pages use a three-column 2008-2009 layout. `webkit.js` adds the search box and Browse Games column and hides the modern store menu. If the script is off, the menu stays and the rest still works.
 
 ## Store front page
 The 2009 front page (browse links, rotating featured game, release tabs, spotlight, news, trailers and demos) is built by `webkit.js` from the store's own feeds.
-"Modern store page" at the bottom right switches to the normal page for sales and events. If the feeds fail or
+"Modern store page" at the bottom left switches to the normal page for sales and events. If the feeds fail or
 JavaScript is off, the normal page is shown.
 
 ## Community pages
@@ -29,5 +27,4 @@ greys and finds game rows and achievements by their pictures, so it keeps workin
 - Individual colours are in `colors.css`.
 
 ## After a Steam update
-The client's class names are generated. If an update renames them, parts of the theme revert to
-the stock look until the selectors are updated.
+The client's class names are generated. If an update renames them, parts of the theme revert to the stock look until the selectors are updated.
