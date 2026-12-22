@@ -1,0 +1,24 @@
+/* classic avatar frames: lime in-game, steel blue online, grey offline */
+:root{--o9-av-in-game:linear-gradient(#b9ee77,#a9d864 45%,#98bd54);--o9-av-online:linear-gradient(#aecae0,#a2b6cb 50%,#8c9eb2);--o9-av-offline:linear-gradient(#5b605c,#4f544f)}
+:root body .avatarHolder.avatarHolder{--av:var(--o9-av-offline);--avw:3px;box-sizing:border-box;padding:var(--avw);background:var(--av);border-radius:3px!important;transform:none!important;box-shadow:0 0 0 1px #0003}
+:root body .friend.online .avatarHolder,:root body .currentUserContainer.online .avatarHolder,:root body .avatarHolder.avatarHolder.online{--av:var(--o9-av-online)}
+:root body .friend.ingame .avatarHolder,:root body .currentUserContainer.ingame .avatarHolder,:root body .avatarHolder.avatarHolder.ingame{--av:var(--o9-av-in-game)}
+:root body .avatarHolder.avatarHolder.offline{--av:var(--o9-av-offline)}
+:root body .avatarHolder.avatarHolder>img.avatar{box-sizing:border-box;width:100%!important;height:100%!important;min-width:0;border:1px solid #0b0f0a!important;border-radius:2px!important;box-shadow:none!important}
+:root body .avatarHolder.avatarHolder>.avatarStatus.avatarStatus{display:none!important}
+:root body .avatarHolder .avatarFrame,:root body .avatarHolder .lgtcHnfBxhs-,:root body .currentUserAvatar .avatarFrame{display:none!important}
+/* very small avatars get a 1px frame */
+:root body .VqBHOVNze5M- .avatarHolder.avatarHolder,:root body .CompactFriendsList .avatarHolder.avatarHolder,:root body .ChatTabsContextMenu .avatarHolder.avatarHolder,:root body .chatTab .avatarHolder.avatarHolder{--avw:1px;border-radius:2px!important}
+:root body .VqBHOVNze5M- .avatarHolder>img.avatar.avatar,:root body .CompactFriendsList .avatarHolder>img.avatar.avatar{border-width:0!important}
+
+/* toasts ("... is now playing"): avatar box followed by a status stripe */
+:root{--o9-av-online-flat:#a2b6cb;--o9-av-in-game-flat:#a9d864}
+:root body .XA47jRZ-kl4-:has(+.ZQ9KB1rwRQg-){--av:var(--o9-av-offline);box-sizing:border-box;padding:3px;border-radius:3px!important;background:var(--av);box-shadow:0 0 0 1px #0003}
+:root body .XA47jRZ-kl4-:has(+.ZQ9KB1rwRQg-:is(.online,.awayOrSnooze)){--av:var(--o9-av-online)}
+:root body .XA47jRZ-kl4-:has(+.ZQ9KB1rwRQg-.ingame){--av:var(--o9-av-in-game)}
+:root body .XA47jRZ-kl4-:has(+.ZQ9KB1rwRQg-)>img{box-sizing:border-box;display:block;width:100%!important;height:100%!important;border:1px solid #0b0f0a;border-radius:2px!important}
+:root body .ZQ9KB1rwRQg-{display:none!important}
+/* hover card: animated avatar and Points Shop frame layers */
+:root body .friendHover .avatarHolder.avatarHolder,:root body .miniProfileHover .avatarHolder.avatarHolder{--avw:3px}
+:root body :is(.friendHover,.miniProfileHover) .lgtcHnfBxhs-{display:none!important}
+:root body :is(.friendHover,.miniProfileHover) .avatarHolder.avatarHolder>:is(video,img){box-sizing:border-box;width:100%!important;height:100%!important;border:1px solid #0b0f0a!important;border-radius:2px!important}

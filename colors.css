@@ -1,0 +1,34 @@
+:root{
+  /* @name title */
+  --o9-title: #5a6a50;
+  /* @name chrome */
+  --o9-chrome: #464646;
+  /* @name face */
+  --o9-face: #686a65;
+  /* @name list */
+  --o9-list: #4a4f49;
+  /* @name button */
+  --o9-button: #7b7d78;
+  /* @name edge */
+  --o9-edge: #050702;
+  /* @name line */
+  --o9-line: #717171;
+  /* @name rule */
+  --o9-rule: #737872;
+  /* @name rim */
+  --o9-rim: #686868;
+  /* @name text */
+  --o9-text: #dee0db;
+  /* @name accent */
+  --o9-accent: #c4b550;
+  /* @name icon */
+  --o9-icon: #c3c5c0;
+  /* @name dim */
+  --o9-dim: #969892;
+  /* @name off */
+  --o9-off: #7b7f79;
+  /* @name select */
+  --o9-select: #2b2d2a;
+  /* @name well */
+  --o9-well: #252525;
+}

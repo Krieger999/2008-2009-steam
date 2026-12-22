@@ -1,23 +1,70 @@
 {
-    "name": "Theme-Template",
-    "author": "Millennium",
-    "description": "An example template theme.",
-
-    "discord_support": {
-        "inviteCodeExcludingLink": "NcNMP6r2Cw"
-    },
-    "github": {
-        "owner": "SteamClientHomebrew",
-        "repo_name": "ThemeTemplate"
-    },
-    "header_image": "https://i.imgur.com/image_here.png",
-    "splash_image": "https://i.imgur.com/image_here.png",
+    "name": "Steam Classic 09",
+    "author": "d0scha",
+    "description": "2008-2009 olive client look for the current Steam client.",
     "tags": [
-        "Example",
-        "Template"
+        "Retro",
+        "Classic"
     ],
-    "version": "1.0.0",
-
+    "version": "1.7.1",
     "Steam-WebKit": "webkit.css",
-    "UseDefaultPatches": true
+    "webkitJS": "webkit.js",
+    "RootColors": "colors.css",
+    "UseDefaultPatches": true,
+    "Patches": [
+        {
+            "MatchRegexString": ".*",
+            "TargetCss": "avatars.css"
+        },
+        {
+            "MatchRegexString": "^notificationtoasts_",
+            "TargetCss": "notifications.custom.css"
+        }
+    ],
+    "Conditions": {
+        "Library layout": {
+            "description": "Full-width game table with no side panel, or the normal split view with game pages.",
+            "default": "Classic list",
+            "values": {
+                "Classic list": {
+                    "TargetCss": {
+                        "affects": [
+                            "^Steam$"
+                        ],
+                        "src": "options/classic-list.css"
+                    }
+                },
+                "Split view": {
+                    "TargetCss": {
+                        "affects": [
+                            "^Steam$"
+                        ],
+                        "src": "options/split-list.css"
+                    }
+                }
+            }
+        },
+        "Skin colour": {
+            "description": "Olive green, or the black variant.",
+            "default": "Olive",
+            "values": {
+                "Olive": {
+                    "TargetCss": {
+                        "affects": [
+                            ".*"
+                        ],
+                        "src": "options/skin-olive.css"
+                    }
+                },
+                "Black": {
+                    "TargetCss": {
+                        "affects": [
+                            ".*"
+                        ],
+                        "src": "options/skin-black.css"
+                    }
+                }
+            }
+        }
+    }
 }

@@ -1,3 +1,337 @@
-/**
- * @description This file styles the steam store
- */
+/* Store + Community pages. Selectors here are the long-lived public class names. */
+:root{color-scheme:dark}
+body,body.v6,body.v7,body.flat_page{font-family:Verdana,"DejaVu Sans",sans-serif!important;color:#c3c5c0!important;background:repeating-linear-gradient(135deg,#414d39 0 1px,#4c5844 1px 3px)!important}
+.responsive_page_frame,.responsive_page_content{background:none!important}
+.responsive_page_template_content,#responsive_page_template_content{max-width:1000px;margin:0 auto;background:#232323!important}
+.page_background_holder,.colored_content_bg,.home_page_background,.page_content_ctn .page_top_area::before{background-image:none!important;background-color:transparent!important}
+.game_page_background,.game,#game_highlights,.block_bg,.page_content_ctn,.home_ctn,.home_page_body_ctn,.leftcol,.contenthub_background{background-color:#232323!important;background-image:none!important}
+#global_header,#global_header .content{background:#232323!important}
+#footer,#footer_spacer{background:#232323!important;color:#8a8c87!important}
+a,.tab_item_name,.supernav,.submenuitem{text-shadow:none!important}
+a:not([class]),.linkbar,.dev_row a,.glance_tags a{color:#76aede!important}
+a:not([class]):hover,.linkbar:hover{color:#fff!important}
+h1,h2,h2.home_page_content_title,.home_section_title,.block_title,.blockbg{font-family:"Trebuchet MS",Verdana,sans-serif!important;color:#d6d0c4!important;text-transform:uppercase;letter-spacing:0!important}
+/* navigation strip */
+.store_nav_area .store_nav_bg,.store_nav_bg,.store_nav{background:#3b3b3b!important;box-shadow:none!important;border-radius:0!important}
+.store_nav .tab>span,.store_nav .tab>.pulldown{color:#d6d0c4!important;font-size:11px!important;text-shadow:none!important}
+.store_nav .tab:hover>span,.store_nav .tab.focus>span{background:#4a4945!important;color:#fff!important}
+.popup_body,.popup_menu,.supernav_content{background:#3b3b3b!important;box-shadow:0 0 0 1px #000!important}
+.popup_menu_item:hover{background:#4a4945!important;color:#fff!important}
+.searchbox,#store_search .searchbox{background:#abacae!important;border:1px solid #35516a!important;box-shadow:none!important;border-radius:0!important}
+#store_nav_search_term,.searchbox input{color:#222!important;font-style:normal!important;font-family:Verdana,sans-serif!important;font-size:11px!important}
+#store_nav_search_term::placeholder{color:#333!important}
+/* capsules, tabs and lists */
+.capsule,.store_capsule,.main_cluster_content,.carousel_container .focus,.small_cap,.cluster_capsule{box-shadow:none!important;border-radius:0!important}
+.store_capsule,.main_cluster_content,.home_area_spotlight,.spotlight_content{background:#4a4945!important;background-image:none!important}
+.home_tabs_row{border:0!important}
+.home_tabs_row .tab,.home_tabs_row .tab_content,.store_horizontal_minislider_ctn .tab{font:700 11px Verdana,sans-serif!important}
+.home_tabs_row .tab{background:#323232!important;color:#c3c5c0!important;border-radius:5px 5px 0 0!important;margin-right:5px!important}
+.home_tabs_row .tab.active{background:#4a4945!important;color:#fff!important}
+.home_tabs_content,.tab_content_ctn{background:#4a4945!important}
+.tab_item,.search_result_row,.recommendation,.wishlist_row{background:#4a4945!important;border-bottom:1px solid #2f2e2b!important;border-radius:0!important;box-shadow:none!important}
+.tab_item:hover,.tab_item.focus,.search_result_row:hover{background:#5a5954!important}
+.tab_item_name,.search_name .title{color:#76aede!important;font-weight:700!important;font-size:12px!important}
+.tab_item_top_tags,.search_released{color:#b7b5ae!important}
+.tab_preview_container,.tab_preview{background:#3b3b3b!important}
+.discount_block,.discount_prices{background:transparent!important}
+.discount_pct,.discount_pct.no_discount{background:#4c5844!important;color:#c5e08a!important}
+.discount_original_price{color:#6c6b66!important}
+.discount_final_price,.game_purchase_price{color:#d6d0c4!important}
+/* product + community panels */
+.game_area_purchase_game,.game_purchase_action_bg,.game_background_glow,.glance_ctn,.rightcol .block,.profile_customization,.workshopItem,.forum_topic,.commentthread_comment,.apphub_Card{background:#3b3b3b!important;background-image:none!important;border-radius:0!important;box-shadow:none!important}
+.profile_header_bg,.profile_content,.apphub_background,.pagecontent,#mainContents{background-color:#232323!important}
+/* buttons */
+.btnv6_blue_hoverfade,.btnv6_blue_blue_innerfade,.btnv6_lightblue_blue,.btn_blue_steamui,.btn_medium,.btn_small_thin,.btn_grey_steamui,.btn_darkblue_white_innerfade,.btnv6_green_white_innerfade,.btn_green_steamui{background:#232323!important;border:1px solid #35516a!important;border-radius:0!important;box-shadow:none!important;color:#76aede!important}
+.btnv6_blue_hoverfade>span,.btnv6_blue_blue_innerfade>span,.btnv6_lightblue_blue>span,.btn_blue_steamui>span,.btn_medium>span,.btn_small_thin>span,.btn_grey_steamui>span,.btn_darkblue_white_innerfade>span,.btnv6_green_white_innerfade>span,.btn_green_steamui>span{background:none!important;color:#76aede!important;font:700 11px/26px Verdana,sans-serif!important;text-shadow:none!important}
+[class*="btn"]:hover>span{color:#fff!important}
+/* scrollbars */
+::-webkit-scrollbar{width:17px;height:17px;background:#464646}
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:#464646}
+::-webkit-scrollbar-thumb{background:#686a65;border:2px solid #464646}
+::-webkit-scrollbar-button:single-button{display:block;width:17px;height:17px;background:#686a65 no-repeat center/7px 4px;border:2px solid #464646}
+::-webkit-scrollbar-button:single-button:vertical:decrement{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 4'%3E%3Cpath d='M0 4 3.5 0 7 4z' fill='%23dee0db'/%3E%3C/svg%3E")}
+::-webkit-scrollbar-button:single-button:vertical:increment{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 4'%3E%3Cpath d='M0 0 3.5 4 7 0z' fill='%23dee0db'/%3E%3C/svg%3E")}
+/* avatar frames on Community pages */
+.playerAvatar{border:0!important;border-radius:1px!important;box-shadow:0 0 0 3px #555a55!important;background:none!important}
+.playerAvatar.online,.online>.playerAvatar{box-shadow:0 0 0 3px #a2b6cb!important}
+.playerAvatar.in-game,.in-game>.playerAvatar{box-shadow:0 0 0 3px #a9d864!important}
+.playerAvatar .profile_avatar_frame{display:none!important}
+
+/* =============================== PRODUCT PAGE =============================== */
+/* 234 left column | 620 main | 290 details, inside a 1232px sheet */
+body.game_bg.application{--w:1232px;--lead:267px;--link:#66b2f0;--lbl:#86b94e;--cream:#cecbc4;--taupe:#4a4945;--dim:#8b8b89;--serif:"Trebuchet MS","Fira Sans","DejaVu Sans Condensed",sans-serif;background:repeating-linear-gradient(135deg,#434e3d 0 1px,#4c5844 1px 3px)!important;font-size:13px}
+body.game_bg.application :is(.responsive_page_template_content,#responsive_page_template_content){max-width:none!important;background:none!important}
+body.game_bg.application :is(.game_page_background,#game_page_background){position:relative;box-sizing:border-box;width:var(--w)!important;max-width:100%;margin:0 auto!important;padding:14px 0 40px!important;background:#232323!important;box-shadow:-6px 0 #3a4233,6px 0 #3a4233,-12px 0 #434e3d,12px 0 #434e3d}
+body.game_bg.application :is(.game_page_background_ctn,.game_background_lighten,.page_background_holder){display:none!important}
+body.game_bg.application :is(.page_content_ctn,.game_background_glow,.block_content,.game_media_and_summary_ctn){background:none!important;box-shadow:none!important}
+body.game_bg.application .game_page_background :is(.page_content,.queue_overflow_ctn,.queue_and_playtime){box-sizing:border-box;width:932px!important;max-width:none!important;margin:0 0 0 var(--lead)!important;padding:0!important;background:none!important}
+body.game_bg.application .page_content .page_content,body.game_bg.application :is(.queue_overflow_ctn,.queue_and_playtime) :is(.page_content,.queue_overflow_ctn){margin-left:0!important}
+body.game_bg.application .page_content>.leftcol{float:left!important;width:620px!important;margin:0!important;padding:0!important;background:none!important}
+body.game_bg.application .page_content>.rightcol{float:right!important;width:290px!important;margin:0!important;padding:0!important;background:none!important}
+
+/* the big store header gives way to the left column (class set by webkit.js) */
+html.o9-product .o9-gone,html.o9-product #global_header{display:none!important}
+.o9-side{position:absolute;z-index:20;pointer-events:auto;left:33px;top:14px;width:202px;font:700 12px/27px Verdana,"DejaVu Sans",sans-serif}
+.o9-side form{display:flex;gap:4px;margin:0 0 47px}
+.o9-side input{box-sizing:border-box;flex:1;min-width:0;height:28px;padding:0 6px;border:1px solid #35516a;border-radius:0;outline:0;background:#abacae;color:#222;font:12px Verdana,"DejaVu Sans",sans-serif}
+.o9-side input::placeholder{color:#333;opacity:1}
+.o9-side input:focus{background:#c9cacc}
+.o9-side form button{width:28px;height:28px;padding:0;border:1px solid #35516a;background:#292929 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23777'%3E%3Ccircle cx='8' cy='8' r='5.5' stroke-width='2'/%3E%3Cpath d='M12 12l6 6' stroke-width='3'/%3E%3C/svg%3E") center/20px no-repeat;cursor:pointer}
+.o9-side h3{margin:0 0 1px;color:#d1cac2;font:700 17px/24px "Trebuchet MS","Fira Sans","DejaVu Sans Condensed",sans-serif;text-transform:uppercase}
+.o9-side a{display:block;color:#66b2f0!important;text-decoration:none}
+.o9-side a:hover{color:#fff!important}
+.o9-side h3:not(:first-of-type){margin-top:38px}
+
+/* title: reads as the caption above the picture */
+body.game_bg.application .page_title_area{margin-bottom:10px!important}
+body.game_bg.application :is(.breadcrumbs,.apphub_AppIcon){display:none!important}
+body.game_bg.application .apphub_HeaderStandardTop{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:center;width:932px}
+body.game_bg.application .apphub_AppName{float:none!important;width:auto!important;max-width:none!important;font:700 22px/28px var(--serif)!important;color:#d1cac2!important;text-transform:none!important;text-shadow:none!important}
+
+/* framed picture that fades into the page */
+body.game_bg.application #game_highlights{height:auto!important;min-height:0!important;overflow:visible!important}
+body.game_bg.application .highlight_ctn{box-sizing:border-box;width:620px!important;height:auto!important;padding:7px 7px 26px!important;border-radius:3px 3px 0 0;background:linear-gradient(var(--cream) calc(100% - 140px),#7e7b72 calc(100% - 72px),#454440 calc(100% - 25px),#232323)!important}
+body.game_bg.application .highlight_overflow{width:606px!important;margin:0!important;padding:0!important;background:none!important}
+body.game_bg.application :is(.highlight_player_area,#highlight_player_area){box-sizing:border-box;width:606px!important;border:4px solid #000!important;background:#000!important}
+body.game_bg.application :is(#highlight_strip,#highlight_strip_scroll,.highlight_strip_item){background-color:transparent!important}
+body.game_bg.application .highlight_strip_item{border-radius:0!important}
+body.game_bg.application .highlight_selector{border-color:#d0a648!important}
+.o9-shots{display:block;width:max-content;margin:10px 0 0 auto}
+
+/* wishlist / follow row */
+body.game_bg.application .queue_overflow_ctn{margin-top:4px!important}
+body.game_bg.application :is(.queue_ctn,.queue_actions_ctn){box-sizing:border-box;width:620px!important;padding:0!important;margin:0!important;background:none!important;font-size:11px;color:var(--dim)!important}
+body.game_bg.application .next_in_queue_area{display:none!important}
+
+/* buy boxes: taupe panel, cream price tag top right, buttons hanging off the bottom edge */
+body.game_bg.application :is(#game_area_purchase,.game_area_purchase){margin-top:22px!important}
+body.game_bg.application .game_area_purchase_game_wrapper{margin:0!important;padding:0!important;background:none!important}
+body.game_bg.application .game_area_purchase_game{position:relative!important;box-sizing:border-box;min-height:66px;margin:0 0 52px!important;padding:8px 12px 1px!important;border:0!important;border-top:1px solid #bab7b2!important;background:var(--taupe)!important;font-size:12px;line-height:16px;color:#c6bebc!important}
+body.game_bg.application .game_area_purchase_game :is(h1,h2,.title){margin:0!important;padding:0 110px 0 0!important;border:0!important;background:none!important;font:700 22px/26px var(--serif)!important;color:#c8c4ba!important;text-transform:none!important}
+body.game_bg.application .game_area_purchase_game :is(p,.package_contents){margin:0!important;padding:0!important;font-size:12px!important;line-height:16px!important;color:#c6c2b8!important}
+body.game_bg.application .game_purchase_discount_countdown{color:#d0a648!important}
+body.game_bg.application .game_area_purchase_platform{position:absolute!important;top:auto!important;right:auto!important;left:12px;bottom:6px;opacity:.45}
+body.game_bg.application .game_purchase_action{position:static!important;display:flex;justify-content:flex-end;gap:5px;min-height:31px;margin:8px -12px -14px 0!important;padding:0!important}
+body.game_bg.application .game_purchase_action_bg{position:static!important;display:flex;height:auto!important;padding:0!important;border:0!important;background:none!important}
+body.game_bg.application .game_area_purchase_game :is(.game_purchase_price,.discount_block){position:absolute!important;top:0;right:0;display:flex!important;align-items:center;gap:6px;width:auto!important;height:25px!important;margin:0!important;padding:0 6px!important;background:#cecbc4!important;color:#111!important;font:700 15px/25px Verdana,"DejaVu Sans",sans-serif!important}
+body.game_bg.application .game_area_purchase_game .discount_prices{position:static!important;display:flex!important;gap:6px;align-items:center;width:auto!important;height:auto!important;padding:0!important}
+body.game_bg.application .game_area_purchase_game .discount_pct{height:auto!important;padding:0 4px!important;background:#4c5844!important;color:#d9ecb5!important;font:700 11px/17px Verdana,"DejaVu Sans",sans-serif!important}
+body.game_bg.application .game_area_purchase_game .discount_original_price{position:static!important;color:#77756e!important;font:11px/25px Verdana,"DejaVu Sans",sans-serif!important}
+body.game_bg.application .game_area_purchase_game .discount_original_price::before{display:none!important}
+body.game_bg.application .game_area_purchase_game .discount_original_price{text-decoration:line-through}
+body.game_bg.application .game_area_purchase_game .discount_final_price{padding:0!important;color:#111!important;font:700 15px/25px Verdana,"DejaVu Sans",sans-serif!important}
+
+/* the two button styles */
+body.game_bg.application .btn_addtocart{position:static!important;margin:0!important;padding:0!important;background:none!important}
+body.game_bg.application :is(.btn_green_steamui,.btnv6_green_white_innerfade,.btnv6_blue_hoverfade,.btnv6_blue_blue_innerfade,.btnv6_lightblue_blue,.btn_blue_steamui,.btn_grey_steamui,.btn_darkblue_white_innerfade),.o9-shots{box-sizing:border-box;border:1px solid #3d5870!important;border-radius:0!important;background:#24292e!important;box-shadow:none!important;color:#66b2f0!important;text-decoration:none!important}
+body.game_bg.application :is(.btn_green_steamui,.btnv6_green_white_innerfade,.btnv6_blue_hoverfade,.btnv6_blue_blue_innerfade,.btnv6_lightblue_blue,.btn_blue_steamui,.btn_grey_steamui,.btn_darkblue_white_innerfade)>span,.o9-shots{padding:0 9px 0 6px!important;background:none!important;color:inherit!important;font:700 12px/29px Verdana,"DejaVu Sans",sans-serif!important;text-shadow:none!important}
+body.game_bg.application :is(.btn_addtocart a,.btn_addtocart button)>span::before,.o9-shots::before{content:"\00bb";margin-right:4px;font-weight:400;opacity:.8}
+body.game_bg.application .btn_addtocart :is(.btn_green_steamui,.btnv6_green_white_innerfade){border-color:#d0a648!important;background:#292827!important;color:#f0b840!important}
+body.game_bg.application :is(.btn_green_steamui,.btnv6_blue_hoverfade,.btnv6_blue_blue_innerfade,.btn_blue_steamui,.btn_grey_steamui):hover,.o9-shots:hover{background:#3a3a38!important}
+body.game_bg.application :is(.btn_green_steamui,.btnv6_blue_hoverfade,.btnv6_blue_blue_innerfade,.btn_blue_steamui,.btn_grey_steamui):hover>span,.o9-shots:hover{color:#fff!important}
+body.game_bg.application :is(.game_area_already_owned,.game_area_comingsoon,.notice_box_content){box-sizing:border-box;width:932px;border:0!important;border-top:1px solid #bab7b2!important;border-radius:0!important;background:var(--taupe)!important;box-shadow:none!important}
+
+/* section headings and text */
+body.game_bg.application .game_description_column :is(h2,.gradientbg):not(.game_area_purchase_game *){margin:0 0 9px!important;padding:0 0 1px!important;border:0!important;border-bottom:1px dotted #55534f!important;background:none!important;font:700 17px/21px var(--serif)!important;color:#d1cac2!important;text-transform:uppercase!important}
+body.game_bg.application .game_description_column :is(.game_area_description,.game_page_autocollapse,.game_area_sys_req){color:#c6bebc!important;font:14px/23px Verdana,"DejaVu Sans",sans-serif!important}
+body.game_bg.application .game_description_column .game_page_autocollapse_ctn{margin-bottom:44px!important}
+body.game_bg.application :is(.game_page_autocollapse_fade,.game_page_autocollapse_readmore){background:linear-gradient(#23232300,#232323)!important;color:#66b2f0!important}
+body.game_bg.application :is(.sysreq_tabs,.sysreq_tab){background:none!important;border-color:#55534f!important}
+body.game_bg.application .sysreq_tab.active{background:var(--taupe)!important;color:#fff!important}
+body.game_bg.application .game_area_dlc_row{background:var(--taupe)!important;border-bottom:1px solid #2f2e2b}
+
+/* details column */
+body.game_bg.application .glance_ctn{background:none!important;color:var(--dim)!important;font:13px/21px Verdana,"DejaVu Sans",sans-serif}
+body.game_bg.application .glance_ctn .game_header_image_ctn{display:none!important}
+body.game_bg.application .glance_ctn::before{content:var(--o9-game-details,"Game details");display:block;height:58px;margin-bottom:12px;padding-right:7px;background:#282828;color:#d1cac2;font:700 17px/86px var(--serif);text-align:right;text-transform:uppercase;overflow:hidden}
+body.game_bg.application .game_description_snippet{height:auto!important;max-height:none!important;margin:0 0 14px!important;padding:0!important;color:#c6bebc!important;font-size:12px!important;line-height:18px!important}
+body.game_bg.application .glance_ctn :is(.glance_ctn_responsive_left,.glance_ctn_responsive_right,.user_reviews,.release_date){margin:0!important;padding:0!important}
+body.game_bg.application :is(.user_reviews_summary_row,.release_date,.dev_row){display:block!important;margin:0!important;padding:0!important;line-height:21px!important}
+body.game_bg.application :is(.user_reviews_summary_row,.release_date,.dev_row)>*{display:inline!important;width:auto!important;min-width:0!important;padding:0!important;font-size:13px!important;white-space:normal!important}
+body.game_bg.application .glance_ctn .subtitle,body.game_bg.application .details_block b,body.game_bg.application .dev_row b{margin-right:4px;color:var(--lbl)!important;font:13px/21px Verdana,"DejaVu Sans",sans-serif!important;text-transform:none!important}
+body.game_bg.application :is(.dev_row,.details_block) a{color:var(--dim)!important;font-weight:400!important;text-decoration:underline!important}
+body.game_bg.application :is(.dev_row,.details_block) a:hover{color:#fff!important}
+body.game_bg.application .glance_tags_label{margin-top:12px;color:var(--lbl)!important;font-size:12px}
+body.game_bg.application .app_tag{border-radius:0!important;background:#333!important;box-shadow:none!important;color:#a9a7a1!important}
+body.game_bg.application .app_tag:hover{background:var(--taupe)!important;color:#fff!important}
+body.game_bg.application .game_meta_data{display:flex!important;flex-direction:column;margin-top:22px!important}
+body.game_bg.application .game_meta_data :is(#responsive_apppage_details_left_ctn,#responsive_apppage_details_right_ctn){display:contents!important}
+body.game_bg.application .game_meta_data :is(.block,.block_content,.block_content_inner,.responsive_apppage_details_left,.responsive_apppage_details_right,.details_block,.underlined_links){box-sizing:border-box;width:auto!important;margin:0!important;border:0!important;background:none!important;box-shadow:none!important}
+body.game_bg.application .game_meta_data .block{padding:0 0 18px!important}
+body.game_bg.application .game_meta_data :is(.block_content,.block_content_inner,.details_block){padding:0!important;color:var(--dim)!important;font:13px/21px Verdana,"DejaVu Sans",sans-serif!important}
+body.game_bg.application .game_meta_data :has(#game_area_metascore){order:-4}
+body.game_bg.application .game_meta_data :has(.details_block){order:-3}
+body.game_bg.application .game_meta_data :has(.game_area_details_specs_ctn){order:-2}
+body.game_bg.application :is(.game_area_features_list_ctn,#category_block){display:block!important;padding:0!important}
+body.game_bg.application .game_area_details_specs_ctn{display:flex!important;align-items:center;box-sizing:border-box;width:100%!important;min-height:43px;margin:0!important;padding:0 0 0 6px!important;border-top:1px solid #484846!important;background:none!important}
+body.game_bg.application .game_area_details_specs_ctn:last-of-type{border-bottom:1px solid #484846!important}
+body.game_bg.application .game_area_details_specs_ctn .icon{flex:0 0 38px;padding:0!important;background:none!important}
+body.game_bg.application .game_area_details_specs_ctn .icon img{max-width:22px;max-height:18px;filter:grayscale(1) brightness(.62)}
+body.game_bg.application .game_area_details_specs_ctn .label{padding:0!important;background:none!important;color:var(--lbl)!important;font:13px/18px Verdana,"DejaVu Sans",sans-serif!important}
+body.game_bg.application .game_area_details_specs_ctn:hover .label{color:#fff!important}
+body.game_bg.application .game_meta_data .linkbar{display:block!important;box-sizing:border-box;width:auto!important;margin:0!important;padding:0 0 0 6px!important;background:none!important;color:var(--link)!important;font:700 12px/30px Verdana,"DejaVu Sans",sans-serif!important}
+body.game_bg.application .game_meta_data .linkbar:hover{color:#fff!important}
+body.game_bg.application .game_language_options :is(td,th){background:none!important;border-color:#3b3b39!important;color:var(--dim)!important}
+body.game_bg.application #game_area_metascore .score{background:none!important;color:#7cc43c!important;font:700 28px/40px Verdana,"DejaVu Sans",sans-serif!important}
+
+body.game_bg.application .apphub_HeaderStandardTop>div[style*="clear"]{display:none!important}
+body.game_bg.application .page_title_area{height:auto!important;margin-bottom:12px!important}
+body.game_bg.application :is(.btn_green_steamui,.btnv6_green_white_innerfade,.btnv6_blue_hoverfade,.btnv6_blue_blue_innerfade,.btnv6_lightblue_blue,.btn_blue_steamui,.btn_grey_steamui,.btn_darkblue_white_innerfade){display:inline-block;vertical-align:top}
+body.game_bg.application :is(.btn_green_steamui,.btnv6_green_white_innerfade,.btnv6_blue_hoverfade,.btnv6_blue_blue_innerfade,.btnv6_lightblue_blue,.btn_blue_steamui,.btn_grey_steamui,.btn_darkblue_white_innerfade)>span{display:block!important}
+body.game_bg.application .highlight_ctn .o9-shots{color:#66b2f0!important;background:#24292e!important;border-color:#3d5870!important}
+body.game_bg.application .highlight_ctn .o9-shots:hover{color:#fff!important}
+body.game_bg.application .game_meta_data .linkbar{text-decoration:none!important}
+body.game_bg.application .app_tag{display:inline-block;padding:0 6px!important;font-size:11px!important;line-height:19px!important}
+
+/* header bar and prices: hold their shape whatever layout the page uses around them */
+body.game_bg.application .glance_ctn{height:auto!important;min-height:0!important;max-height:none!important}
+body.game_bg.application .glance_ctn::before{display:flex;flex:0 0 58px;box-sizing:border-box;width:100%;height:58px;align-items:flex-end;justify-content:flex-end;padding:0 7px 4px 0;line-height:24px;overflow:visible}
+body.game_bg.application .game_area_purchase_game .discount_block{flex-direction:row!important;flex-wrap:nowrap;white-space:nowrap}
+body.game_bg.application .game_area_purchase_game .discount_prices{flex-direction:row!important;flex-wrap:nowrap;justify-content:flex-end!important;align-items:center!important}
+body.game_bg.application .game_area_purchase_game :is(.discount_original_price,.discount_final_price){position:static!important;float:none!important;width:auto!important;height:25px!important;margin:0!important;padding:0!important;transform:none!important;line-height:25px!important}
+
+/* footer */
+body.game_bg.application :is(#footer,#footer_spacer,footer){background:#000!important;color:#666!important}
+body.game_bg.application :is(#footer,footer) a{color:#4a6d8c!important}
+
+/* narrow windows: no left column, then a single column */
+@media (max-width:1239px){body.game_bg.application{--w:964px;--lead:16px}.o9-side{position:relative;left:auto;top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;width:932px;margin:0 0 12px 16px}.o9-side form{flex:0 0 230px;margin:0}.o9-side h3{display:none}}
+@media (max-width:979px){body.game_bg.application{--w:652px}body.game_bg.application .game_page_background :is(.page_content,.queue_overflow_ctn,.queue_and_playtime),.o9-side,body.game_bg.application .apphub_HeaderStandardTop{width:620px!important}body.game_bg.application .page_content>.rightcol{float:none!important;clear:both;width:620px!important}body.game_bg.application #game_highlights{display:flex;flex-direction:column-reverse}}
+/* =============================== FRONT PAGE =============================== */
+/* The 2009 store: left links | featured games | spotlight and news, on a dark page between olive edges */
+html.o9-home-on,html.o9-home-on body{background:repeating-linear-gradient(135deg,#4c5541 0 3px,#56604a 3px 6px) fixed!important}
+html.o9-home-on .o9-gone,html.o9-home-on #global_header,html.o9-home-on :is(#footer,#footer_spacer){display:none!important}
+#o9-home{--link:#66b2f0;display:none;box-sizing:border-box;width:calc(100% - 52px);max-width:1360px;min-height:100vh;margin:0 auto;padding:18px 30px 60px;background:#232323;grid-template-columns:205px minmax(0,690px) 320px;justify-content:center;align-items:start;column-gap:34px;font:12px/16px Verdana,"DejaVu Sans",sans-serif;color:#b9b9b9;text-align:left}
+html.o9-home-on #o9-home{display:grid}
+#o9-home *{box-sizing:border-box}
+#o9-home a{color:var(--link)!important;text-decoration:none!important}
+#o9-home a:hover{color:#fff!important}
+#o9-home a:focus-visible,#o9-home button:focus-visible{outline:1px solid #c4b550;outline-offset:2px}
+#o9-home img{display:block;width:100%;height:100%;object-fit:cover}
+#o9-home s{margin-right:6px;color:#7d7d7d}
+
+/* left column */
+.o9-left{padding-top:22px;font:700 12px/30px Verdana,"DejaVu Sans",sans-serif}
+.o9-left form{display:flex;gap:6px;margin:0 0 46px}
+.o9-left input{flex:1;min-width:0;height:28px;padding:0 6px;border:1px solid #35516a;border-radius:0;outline:0;background:#abacae;color:#222;font:12px Verdana,"DejaVu Sans",sans-serif}
+.o9-left input::placeholder{color:#333;opacity:1}
+.o9-left input:focus{background:#c9cacc}
+.o9-left form button{width:30px;height:30px;margin-top:-1px;padding:0;border:1px solid #35516a;background:#292929 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23777'%3E%3Ccircle cx='8' cy='8' r='5.5' stroke-width='2'/%3E%3Cpath d='M12 12l6 6' stroke-width='3'/%3E%3C/svg%3E") center/20px no-repeat;cursor:pointer}
+.o9-left section{margin-bottom:36px}
+.o9-left a{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#o9-home .o9-left h3{margin:0 0 2px;color:#d1cac2;font:700 18px/26px "Trebuchet MS","Fira Sans","DejaVu Sans Condensed",sans-serif;letter-spacing:.3px;text-transform:uppercase}
+
+/* centre */
+.o9-main{padding-top:36px}
+.o9-panel{padding:6px 6px 12px;border:1px solid #4a4a4a;border-radius:3px;background:#3d3d3d}
+.o9-pic{display:block;overflow:hidden;background:#1b1b1b}
+.o9-hero{aspect-ratio:670/258}
+.o9-segs{display:flex;justify-content:space-between;align-items:center;height:20px;margin-top:2px}
+.o9-segs>div{display:flex;height:20px}
+.o9-segs button{width:40px;height:20px;padding:0;border:0;border-right:1px solid #3d3d3d;background:#262626;cursor:pointer}
+.o9-segs button:hover{background:#555}
+.o9-segs button[aria-current=true]{background:#c9c9c9}
+.o9-cost{color:#c2c2c2;font:11px/14px Verdana,"DejaVu Sans",sans-serif}
+.o9-segs .o9-cost{padding-right:6px}
+.o9-hero-name{padding:9px 4px 16px;color:#c9c9c9;font:14px/18px Arial,"Liberation Sans",sans-serif}
+.o9-four{display:grid;grid-template-columns:1fr 1fr;gap:12px 8px}
+.o9-four .o9-pic{aspect-ratio:331/125}
+.o9-four .o9-cost{display:block;padding:6px 2px 4px}
+.o9-tabs{display:flex;gap:5px;margin-top:38px;padding-left:2px}
+.o9-tabs button{height:34px;padding:0 12px;border:0;border-radius:4px 4px 0 0;background:#363636;color:#b9b9b9;font:700 12px/34px Verdana,"DejaVu Sans",sans-serif;cursor:pointer}
+.o9-tabs button[aria-selected=true]{background:#454545;color:#fff}
+.o9-tabs button:hover{color:#fff}
+.o9-list{padding:0 6px 6px;background:#454545}
+#o9-home .o9-row{display:grid;grid-template-columns:172px minmax(0,1fr) auto;gap:14px;align-items:start;padding:6px 0;border-top:1px solid #353535}
+#o9-home .o9-row:first-child{border-top:0}
+.o9-row>span:first-child{height:64px;background:#1b1b1b}
+.o9-row b{display:block;color:var(--link);font:700 15px/18px "Trebuchet MS","Fira Sans","DejaVu Sans Condensed",sans-serif;letter-spacing:.3px}
+.o9-row small{display:block;color:#b5b5b5;font:12px/16px Verdana,"DejaVu Sans",sans-serif;letter-spacing:.4px}
+.o9-row:hover b{color:#fff}
+.o9-row .o9-cost{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;min-height:64px;padding-right:8px;font-size:12px;line-height:15px}
+.o9-row .o9-cost s{margin:0;font-size:11px}
+
+/* right column */
+.o9-right{padding-top:8px}
+#o9-home .o9-acct{display:block;margin-bottom:12px;text-align:right;color:#fff!important;text-decoration:underline!important;font-size:12px}
+#o9-home .o9-box{position:relative;display:flex;align-items:flex-end;justify-content:flex-end;height:64px;margin:0;padding:0 9px 7px;overflow:hidden;background:linear-gradient(#3a3a3a,#333);color:#d1cac2;font:700 19px/22px "Trebuchet MS","Fira Sans","DejaVu Sans Condensed",sans-serif;letter-spacing:.3px;text-transform:uppercase}
+#o9-home .o9-box[data-tag]::before{content:attr(data-tag);position:absolute;left:-17px;top:5px;width:80px;transform:rotate(-45deg);background:linear-gradient(#8fa8c4,#6f8cab);color:#fff;font:700 10px/17px Verdana,"DejaVu Sans",sans-serif;letter-spacing:0;text-align:center;text-transform:uppercase}
+.o9-spot{margin-bottom:44px}
+.o9-spot .o9-pic{aspect-ratio:460/215}
+#o9-home .o9-spot h4{margin:10px 0 2px;color:#d6d6d6;font:700 17px/21px "Trebuchet MS","Fira Sans","DejaVu Sans Condensed",sans-serif;letter-spacing:.3px}
+.o9-spot .o9-cost{margin:0;font-size:12px}
+.o9-links{padding:12px 0 6px}
+.o9-links a{display:block;margin-bottom:12px;font:700 11px/15px Verdana,"DejaVu Sans",sans-serif;letter-spacing:.2px}
+#o9-home .o9-more{display:inline-block;margin:0 0 50px;padding:5px 8px;border:1px solid #4d7193;background:#1d1d1d;font:700 12px/16px Verdana,"DejaVu Sans",sans-serif}
+#o9-home .o9-more:hover{border-color:#8bb9e0}
+.o9-links:not(:has(+.o9-more)){margin-bottom:44px}
+
+#o9-back{display:none;position:fixed;right:14px;bottom:14px;z-index:9999;padding:0 12px;border:1px solid #050702;background:#686a65;color:#dee0db;font:12px/28px Verdana,"DejaVu Sans",sans-serif;cursor:pointer}
+html.o9-modern #o9-back{display:block}
+@media (max-width:1240px){#o9-home{grid-template-columns:minmax(0,690px) 300px;width:calc(100% - 24px);padding:14px 18px 40px}
+  .o9-left{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;padding:0 0 4px}.o9-left form{flex:0 0 240px;margin:0}
+  .o9-left section{display:contents}.o9-left section:not(:first-of-type):not(:last-of-type){display:none}#o9-home .o9-left h3{display:none}.o9-main{padding-top:14px}}
+@media (max-width:900px){#o9-home{grid-template-columns:minmax(0,1fr)}.o9-right{padding-top:20px}}
+/* the modern menu, on the classic front page and on game pages */
+html:is(.o9-home-on,.o9-product) :is([data-o9-gone],#store_header,[data-featuretarget^="store-menu"]),html:is(.o9-home-on,.o9-product) :is(nav,header,[role="navigation"],[role="banner"]):has([role="search"],search){display:none!important}
+#o9-home .o9-box[data-tag]:has(+.o9-links+.o9-more[href="/demos/"])::before{background:linear-gradient(#a6c76a,#7d9e45)}
+
+/* =============================== COMMUNITY: GAMES + ACHIEVEMENTS =============================== */
+html.o9-comm body{font-family:Verdana,"DejaVu Sans",Tahoma,sans-serif!important}
+html.o9-comm body :is(div,span,a,button,input,h1,h2,h3,h4,p,label){font-family:inherit!important;letter-spacing:0!important}
+html.o9-comm [data-o9-h]{font-family:"Trebuchet MS","Fira Sans","DejaVu Sans Condensed",sans-serif!important;font-weight:700!important;color:#d1cac2!important;letter-spacing:0!important}
+html.o9-comm :is(input[type=text],input[type=search],input:not([type])){border:1px solid #35516a!important;border-radius:0!important;background:#abacae!important;color:#222!important;box-shadow:none!important}
+html.o9-comm :is(input[type=text],input[type=search],input:not([type]))::placeholder{color:#333!important}
+html.o9-comm :is(button,[role=button],[role=combobox]){border-radius:0!important}
+
+/* games: grey bar rows, 184x69 logos, green labels */
+html.o9-cgames [data-o9-row]{border:0!important;border-top:1px solid #555!important;border-bottom:1px solid #1c1c1c!important;border-radius:0!important;background:#3b3b3b!important;box-shadow:none!important;background-image:none!important}
+html.o9-cgames [data-o9-row]:hover{background:#444!important}
+html.o9-cgames [data-o9-logobox]{flex:0 0 184px!important;width:184px!important;height:69px!important;min-height:0!important;max-height:69px!important;align-self:flex-start!important;overflow:hidden!important}
+html.o9-cgames img[data-o9-logo]{box-sizing:border-box;width:184px!important;height:69px!important;object-fit:cover;border:1px solid #000!important;border-radius:0!important}
+html.o9-cgames [data-o9-row] [data-o9-label]{text-transform:none!important;color:#86b94e!important;font-size:11px!important;letter-spacing:0!important}
+html.o9-cgames [data-o9-row] a{color:#fff!important;font-family:Arial,"Liberation Sans",sans-serif!important}
+html.o9-cgames [data-o9-row] :is(button,[role=button]){border:1px solid #3d5870!important;background:#24292e!important;box-shadow:none!important;color:#66b2f0!important;font:700 11px/22px Verdana,"DejaVu Sans",sans-serif!important}
+html.o9-cgames [data-o9-row] :is(button,[role=button]):hover{background:#3a3a38!important;color:#fff!important}
+
+/* achievements: lit rows when unlocked, dark rows when locked, no glow */
+html.o9-comm [data-o9-ach]{margin-bottom:2px!important;border:0!important;border-top:1px solid #5f5e59!important;border-radius:0!important;box-shadow:none!important;background:#4a4945!important;background-image:none!important}
+html.o9-comm [data-o9-ach] *{text-transform:none!important;box-shadow:none!important;text-shadow:none!important}
+html.o9-comm [data-o9-ach] *:not(img){border-image:none!important}
+html.o9-comm [data-o9-ach] img[data-o9-icon]{border:1px solid #000!important;border-radius:0!important;filter:none!important}
+html.o9-comm [data-o9-ach] :is(h1,h2,h3,h4,b,strong){color:#fff!important;font:700 13px/18px Arial,"Liberation Sans",sans-serif!important}
+html.o9-comm [data-o9-ach=off]{border-top-color:#3a3a3a!important;background:#2b2b2b!important}
+html.o9-comm [data-o9-ach=off],html.o9-comm [data-o9-ach=off] *{color:#7d7d7d!important}
+html.o9-comm [data-o9-ach=off] img[data-o9-icon]{filter:grayscale(1)!important;opacity:.6}
+
+/* community home and news hub: no 2009 original, so only the theme's greys, fonts and square corners */
+html.o9-cplain body{background:#232323!important}
+html.o9-cplain :is(h1,h2){font-family:"Trebuchet MS","Fira Sans","DejaVu Sans Condensed",sans-serif!important;font-weight:700!important;color:#d1cac2!important;letter-spacing:0!important;text-shadow:none!important}
+html.o9-cplain :is(div,a,button,img,input,section,article,span)[class]{border-radius:0!important}
+html.o9-cplain [class*=avatar] img,html.o9-cplain img[class*=avatar]{border-radius:0!important}
+html.o9-cplain :is(button,[role=button]):not(:has(img)){box-shadow:none!important;text-shadow:none!important}
+
+/* friends list: 2009 grey name boxes with the classic avatar frames */
+html.o9-cfriends .friend_block_v2{border:0!important;border-top:1px solid #555!important;border-bottom:1px solid #1c1c1c!important;border-radius:0!important;background:#3b3b3b!important;box-shadow:none!important}
+html.o9-cfriends .friend_block_v2:hover{background:#474747!important}
+html.o9-cfriends .friend_block_v2 .player_avatar{box-sizing:border-box!important;flex:none!important;align-self:center!important;width:48px!important;height:48px!important;min-height:0!important;max-height:none!important;padding:3px!important;overflow:hidden!important;border:0!important;border-radius:0!important;background:linear-gradient(#5b605c,#4f544f)!important}
+html.o9-cfriends .friend_block_v2 .player_avatar img{box-sizing:border-box!important;display:block!important;width:100%!important;height:100%!important;margin:0!important;border:1px solid #0b0f0a!important;border-radius:0!important}
+html.o9-cfriends .friend_block_v2:is(.online,.away,.snooze) .player_avatar{background:linear-gradient(#aecae0,#a2b6cb 50%,#8c9eb2)!important}
+html.o9-cfriends .friend_block_v2.in-game .player_avatar{background:linear-gradient(#b9ee77,#a9d864 45%,#98bd54)!important}
+html.o9-cfriends .friend_block_v2 .friend_block_content{font-family:Arial,"Liberation Sans",sans-serif!important;font-size:13px!important;color:#9a9a9a!important}
+html.o9-cfriends .friend_block_v2:is(.online,.away,.snooze) .friend_block_content{color:#7fb6e6!important}
+html.o9-cfriends .friend_block_v2.in-game .friend_block_content{color:#b4dd6c!important}
+html.o9-cfriends .friend_block_v2 .friend_small_text,html.o9-cfriends .friend_block_v2 .friend_small_text *{color:#8bb54b!important;font-family:Verdana,"DejaVu Sans",sans-serif!important;font-size:11px!important}
+html.o9-cfriends .friend_block_v2.offline .friend_small_text,html.o9-cfriends .friend_block_v2.offline .friend_small_text *{color:#7a7a7a!important}
+html.o9-cfriends :is(.state_block_title,.profile_friends .title_bar,h2,h3){font-family:"Trebuchet MS","Fira Sans","DejaVu Sans Condensed",sans-serif!important;font-weight:700!important;color:#d1cac2!important;letter-spacing:0!important}
+html.o9-cfriends :is(div,a,span,input,button)[class]{border-radius:0!important}
+html.o9-cfriends body{background:#232323!important}
+
+/* wishlist: grey bars like the 2009 wishlist, square tags */
+html.o9-cwish body{background:#232323!important}
+html.o9-cwish [data-o9-row]{border:0!important;border-top:1px solid #555!important;border-bottom:1px solid #1c1c1c!important;border-radius:0!important;background:#3b3b3b!important;box-shadow:none!important}
+html.o9-cwish [data-o9-row]:hover{background:#424242!important}
+html.o9-cwish [data-o9-row] *{border-radius:0!important;box-shadow:none!important;text-shadow:none!important}
+html.o9-cwish [data-o9-row] img[data-o9-logo]{border:1px solid #000!important}
+html.o9-cwish :is(input,button,[role=button],[role=combobox],select)[class]{border-radius:0!important}
+html.o9-cwish [data-o9-row] :is(div,section,article,a):has(*):not(:has(>img)){background-color:transparent!important;background-image:none!important}

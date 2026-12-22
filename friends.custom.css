@@ -1,3 +1,545 @@
-/**
- * @description This file styles friends list, chat, and other related areas. 
- */
+/* Steam Classic 09: friends list and chat */
+/* ---- generated: client colours re-toned ---- */
+:root .AWM2T-sfNd0-._DialogInputContainer {background:#585b56}
+:root .rLxoT9L8pa8-.DesktopUI, :root .DesktopUI .rLxoT9L8pa8- {background:#3d3d3d}
+:root .rB0bL-tvRQQ- .JQcvLkhr-Qg-.DesktopUI, :root .DesktopUI .rB0bL-tvRQQ- .JQcvLkhr-Qg- {color:#d1d3ce}
+:root .lEqqqt0n--k- .DialogControlsSectionHeader {border-bottom:1px solid #474847}
+:root .lEqqqt0n--k- ._DialogInputContainer.Active {color:#2c2c2c}
+:root .lEqqqt0n--k- ._DialogInputContainer.Active .DialogListBuilderInput_Input {color:#2c2c2c}
+:root .lEqqqt0n--k- .DialogBodyText {color:#f1f2f0}
+:root button.VCubv9Yx4Q0-.DialogButton, :root button.VCubv9Yx4Q0-.DialogButton:enabled, :root button.VCubv9Yx4Q0-.DialogButton:active, :root button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover {color:#f1f2f0}
+:root button.VCubv9Yx4Q0-.DialogButton.dxKJuO1hiLQ-, :root button.VCubv9Yx4Q0-.DialogButton:enabled.dxKJuO1hiLQ-, :root button.VCubv9Yx4Q0-.DialogButton:active.dxKJuO1hiLQ-, :root button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover.dxKJuO1hiLQ- {background:#2c2c2c}
+:root button.VCubv9Yx4Q0-.DialogButton.Primary:hover, :root button.VCubv9Yx4Q0-.DialogButton:enabled.Primary:hover, :root button.VCubv9Yx4Q0-.DialogButton:active.Primary:hover, :root button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover.Primary:hover {background:#7b7d787c}
+:root button.VCubv9Yx4Q0-.DialogButton:active, :root button.VCubv9Yx4Q0-.DialogButton:enabled:active, :root button.VCubv9Yx4Q0-.DialogButton:active:active, :root button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover:active {color:#474847}
+:root button.VCubv9Yx4Q0-.DialogButton:active.Primary, :root button.VCubv9Yx4Q0-.DialogButton:enabled:active.Primary, :root button.VCubv9Yx4Q0-.DialogButton:active:active.Primary, :root button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover:active.Primary {background:#7b7d78}
+:root button.VCubv9Yx4Q0-.DialogButton.Disabled, :root button.VCubv9Yx4Q0-.DialogButton[disabled], :root button.VCubv9Yx4Q0-.DialogButton:enabled.Disabled, :root button.VCubv9Yx4Q0-.DialogButton:enabled[disabled], :root button.VCubv9Yx4Q0-.DialogButton:active.Disabled, :root button.VCubv9Yx4Q0-.DialogButton:active[disabled], :root button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover.Disabled, :root button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover[disabled] {background:#2e2e2e}
+:root ._7IQ7dO6JJsQ-.DesktopUI, :root .DesktopUI ._7IQ7dO6JJsQ- {color:#b2b4af}
+:root .DesktopUI .JFSzUCtMXFw- {background:#636661}
+:root .DesktopUI ._76JQCA2LSJ0- {color:#f1f2f0}
+:root .DesktopUI ._76JQCA2LSJ0-:hover, :root .DesktopUI ._76JQCA2LSJ0-._1Zkw8Hwe0PE- {color:#636661;background:#dcded9}
+:root .DesktopUI ._76JQCA2LSJ0-.disabled, :root .DesktopUI ._76JQCA2LSJ0-.disabled:hover {color:#9a9c97}
+:root .ChatMessageEntryVoice {background:#3d3d3d radial-gradient(128px 128px at 20%,#1da834 0%,#3d3d3d00 100%) -190px 0/256px 128px no-repeat}
+:root .VoiceToggle.Inactive:hover {background-color:#60635e}
+:root .watchPartyDialog .watchOptionRow {border-bottom:1px solid #787a75}
+:root .watchPartyDialog .watchOption .watchOptionTitle .friendName {color:#edeeeb}
+:root .ChatRoomListGroupItem.WatchPartyGroup .groupNameStatusContainer .chatRoomDetails {color:#c4c6c1}
+:root .DialogButton.watchHowButton .SVGIcon_FriendRequest, :root .DialogButton.watchHowButton .SVGIcon_NewChatGroup .Bubble {fill:#d9dbd6}
+:root .DialogButton.watchHowButton .SVGIcon_NewChatGroup line {stroke:#636661}
+:root .da-aiolTzeA-.online .SVGIcon_SteamDeck path, :root .da-aiolTzeA-.online .SVGIcon_VRIcon path, :root .da-aiolTzeA-.online .SVGIcon_MobilePhone path, :root .da-aiolTzeA-.online .SVGIcon_BigPicture path {fill:#a3a59f}
+:root .SF1sJnuMqxw-.online .rALHh8gNXzk- {color:#a3a59f}
+:root .vOGePKVOcl4- .gVMK7GEJtxc-.online .y9n13dnyfCw- .Ggu8D-7EzqA- {color:#a3a59f}
+:root .friendPlayerLevel.lvl_60 {border-color:#a0a29d}
+:root .mutualFriendTitle {color:#a3a59f}
+:root .online .KzNkmPbkAaI-, :root .online .-rLUGeiOB5k-.KzNkmPbkAaI- a, :root .online .-rLUGeiOB5k-.KzNkmPbkAaI- a:hover, :root .online .-rLUGeiOB5k-.KzNkmPbkAaI- a:active, :root .online .-rLUGeiOB5k-.KzNkmPbkAaI- a:visited {color:#a3a59f}
+:root .ChatTabs .ne8a3CldZh4- .eOmjO6XkTx4- {color:#c0c2bd}
+:root .RightButtons .bRZHVS2N0d4-.DialogButton:hover {color:#2c2c2c}
+:root .isCurrentUser .ujQzZHiwLOw- {color:#b3b5b0}
+:root .isCurrentUser ._7oz9f6rW2cU- {color:#a6a8a3}
+:root .kCAZczB6-44- ._0ERsCKj3LeY- .SVGIcon_Button.SVGIcon_VoiceRoom {color:#9a9c97}
+:root .kCAZczB6-44- .M7CnvxY-wpk-.friend .c41dx2xfkBw-, :root .kCAZczB6-44- .M7CnvxY-wpk-.friend .orWvGW5rr8M- {color:#9a9c97}
+:root .ChatTabsContextMenu .ChatTabContextMenuItem .CKeTo7GUttw-.vkipGY2XbEk-:hover {background-color:#6a6c67}
+:root ._67i85CMQ7sg- .DialogInput.DialogTextInputBase {color:#b2b4af;background:#474847}
+:root .BBCodeResizableComponent.Minimized:hover .BBCodeCollapsed_Friend {background-color:#888a84}
+:root .BBCodeCollapsed_Friend {background-color:#525650}
+:root .chatMemberGameButton {color:#9a9c97;background-color:#484b48}
+:root .FriendPicker_Focus .FriendPicker_SuggestedFriend.Focus {background:linear-gradient(90deg,#5d605b80 0% 20%,#0000 100%)}
+:root .ChatHistorySelector {background:radial-gradient(120% 160% at 40%,#636661 0%,#0000 75%)}
+:root .FriendsListAndChatsSteamDeck .FriendsDataOutofDate div {background-color:#636661}
+:root .friendsui-container .SVGIcon_Button.SVGIcon_CopyToClipboard {stroke:#b3b5b0}
+:root .friendsui-container .SVGIcon_Pin .ground, :root .friendsui-container .SVGIcon_Pin .point, :root .friendsui-container .SVGIcon_Pin .head {fill:#868882}
+:root .friendsui-container .SVGIcon_Pin .head {fill:#404040;stroke:#868882}
+:root .friendsui-container .SVGIcon_Pin .ground {stroke:#5b5e59}
+:root .friendsui-container .SVGIcon_Pin.Pinned .head {fill:#4a4f49}
+:root .friendsui-container .SVGIcon_TextChat {fill:#989a94}
+:root .friendsui-container .SVGIcon_TextRoom .TextLines {stroke:#989a94}
+:root .friendsui-container .SVGIcon_PlusCircle {stroke:#c4c6c1}
+:root .friendsui-container .SVGIcon_VoiceRoom .Microphone, :root .friendsui-container .SVGIcon_VoiceRoom .AudioLines {fill:#989a94}
+:root .ChatRoomList::-webkit-scrollbar-thumb {background-color:#696b6600}
+:root .friendlistListContainer::-webkit-scrollbar-thumb {background-color:#696b6600}
+:root .ChatRoomList:hover::-webkit-scrollbar-thumb {background-color:#696b66}
+:root .friendlistListContainer:hover::-webkit-scrollbar-thumb {background-color:#696b66}
+:root .friendlistListContainer:hover::-webkit-scrollbar-thumb:hover {background-color:#7c7e79}
+:root .ChatRoomList div::-webkit-scrollbar-thumb:hover {background-color:#7c7e79}
+:root .ChatRoomList textarea::-webkit-scrollbar-thumb:hover {background-color:#7c7e79}
+:root .friendlistListContainer {background:radial-gradient(at 50% 30%,#454545 0%,#414141 50%,#3e3e3e 100%)}
+:root .friendListHeaderContainer {background-color:#444444}
+:root .friendListHeaderContainer {box-shadow:inset 1px 1px 1px #636661bf,inset -1px 0 1px #63666140}
+:root .currentUserContainer {border-bottom:1px solid #696b664d}
+:root .persona_menu_descriptor {color:#9d9f99}
+:root .persona_menu_dnd_descriptor {color:#9d9f99}
+:root .personaContextMenuItem:hover .persona_menu_descriptor, :root .personaContextMenuItem:hover .persona_menu_dnd_descriptor {color:#b6b8b3}
+:root .FriendChatTypingNotification {color:#b1b3ae;background:linear-gradient(0deg,#3d3d3de6 0%,#3f3f3fe6 12px,#3f3f3f00 80%)}
+:root .friendsListSectionTitle {color:#d9dbd6;background-color:#696b66}
+:root .friendsListSectionTitle .SVGIcon_NewChatGroup {fill:#d9dbd6}
+:root .friendsListSectionTitle .SVGIcon_NewChatGroup line {stroke:#696b66}
+:root .friendsTabButtonsContainer .friendRequestButton .SVGIcon_Notification {stroke:#696b66}
+:root .friendInviteContainer .friend .inviteLabel {color:#a3a59f;color:#888a85!important}
+:root .friendInviteButton.bright.acceptFriendInvite:hover, :root .friendInviteButton.bright.declineFriendInvite:hover {background-color:#757772}
+:root .friendInviteButton.bright.acceptFriendInvite, :root .friendInviteButton.bright.declineFriendInvite {background-color:#62645f}
+:root .clanInviteContainer .clanAvatar .clanAvatarIcon {border:1px solid #585b56}
+:root .clanInvitesGroupContainer a.clanManageButton {color:#f6f7f5;background-color:#62645f}
+:root .friendSearchInput[type=text] {background-color:#474947}
+:root .friendSearchInput[type=text]:focus {background-color:#494e49}
+:root .friendSearchInput::selection {background-color:#b1b3ae}
+:root .AssignCategoriesDialog_Friend {background:#62645f}
+:root .FriendsListContent .friendlistListContainer .friendGroup.onlineFriends {background:linear-gradient(#77797400 0,#696b6600 320px)}
+:root .FriendsListContent .friendlistListContainer .friendGroup.offlineFriends {background:linear-gradient(#0000 0,#696b6600 320px)}
+:root .friendGroup.Friends {border-bottom:1px solid #a6a8a3}
+:root .currentUserContainer.online .status, :root .friend.online .status {color:#a3a59f}
+:root .friend.watchingbroadcast {color:#edeeeb}
+:root .friendStatusHover.online:hover, :root .friendStatusHover.online.Friend_ContextMenuActive {background-color:#4a4e494d}
+:root .quickAccessFriends .favoriteElement:hover .friend {background-color:#4a4e4900}
+:root .friend.firstInGroup .SteamPlayerGroupLines {border-inline-start:1px solid #9c9e98;border-top:1px solid #9c9e98}
+:root .friend.inGroup .SteamPlayerGroupLines {border-inline-start:1px solid #9c9e98}
+:root .friend.lastInGroup .SteamPlayerGroupLines {border-inline-start:1px solid #9c9e98;border-bottom:1px solid #9c9e98}
+:root .chatTabSelector {background:linear-gradient(#5a5d58 0 80%,#4a4e49 100%)}
+:root .chatTabSelector:hover {background:linear-gradient(#80827d 0,#676964 80%,#5a5d58 100%)}
+:root .TheaterMode .ChatTabs.activeTabHasBroadcast.TheaterTopHovered .theaterModeHoverSpace {background-color:#5b5e59}
+:root .chatTabList .chatTab, :root .ChatTabsBackButton {background:#5a5d58}
+:root .chatTabList .chatTab:not(.active) {background:#3e3e3e}
+:root .chatTab:not(.active):hover {background-color:#464646}
+:root .chatTab .chatTabHighlight {background:radial-gradient(at 10% -8px,#d8dad54d 0%,#d8dad533 10%,#5a5d581a 55%,#5a5d5800 80%)}
+:root .chatTab.VoiceActive .chatTabHighlight {background:radial-gradient(at 10% -8px,#52fd1e 0%,#52ff424d 30%,#5a5d581a 55%,#5a5d5800 80%)}
+:root .chatDialogs {background:radial-gradient(at 50% 30%,#494c48 0%,#414141 50%,#323232 100%)}
+:root .chatWindow {background:radial-gradient(at 50% 30%,#454545 0%,#414141 50%,#3e3e3e 100%)}
+:root .chatFileUploadPreviewContainer {background:#494e49}
+:root .chatFileUploadPreviewContainer .SVGIcon_Video {fill:#a9aba6}
+:root .chatFileUploadCancel {background-color:#696b66e6}
+:root .chatFileUploadCancel:hover {background-color:#80827de6}
+:root .chatFileUploadProgressContainer {background:#494e49}
+:root .chatRoomInviteInline.msg {background:linear-gradient(90deg,#6c6e69 0%,#484b48 100%)}
+:root .msg div.ChatMessageOpenGraph {background:linear-gradient(90deg,#7a7c774d 40%,#7a7c770d 100%)}
+:root .msg .ChatMessageOpenGraph_Title {color:#dddfda}
+:root .ChatMessageInvite {color:#d3d5d0;background:radial-gradient(256px 256px at 20% 20%,#626560 0%,#484b48 50%,#474847 100%)}
+:root .ChatMessageInvite.GroupAlreadyJoined, :root .ChatMessageInvite.Inviter {background:radial-gradient(256px 256px at 20% 20%,#62656080 0%,#484b4880 50%,#47484780 100%),#434343}
+:root .ChatMessageInvite .groupAlreadyJoined {color:#abada8}
+:root .ChatMessageInvite.InviteExpired {background:radial-gradient(256px 256px at 20% 20%,#62656080 0%,#484b4880 50%,#47484780 100%)}
+:root .ChatMessageInvite.broadcastInviteMsg .leftInviteContainer {background:radial-gradient(128px 100px at 50% 40%,#4d524c 0%,#303030a3 100%)}
+:root .msg.ChatMessageInvite .invitedTimeLabel {color:#abada880}
+:root .inviteLinkContainer .DialogInputLabelGroup .DialogInput {background:#4d524c;border:.5px inset #aaaca766}
+:root .inviteLinkContainer .DialogDropDown._DialogInputContainer {background-color:#4d514b}
+:root .inviteLinkContainer .DialogDropDown._DialogInputContainer:hover {background-color:#636661}
+:root .inviteLinkContainer .DialogInput_Wrapper._DialogLayout {background-color:#696b66}
+:root .ChatMessageInvite.RequestingInfo .postedExpiredInvite, :root .ChatMessageInvite.InviteExpired .postedExpiredInvite {color:#a4a6a1}
+:root .ChatMessageInvite.VoiceChannelInvite .VoiceChannelDetails {color:#d3d5d080}
+:root .ChatMessageInvite.VoiceChannelInvite .VoiceChannelDetails .inviteHighlight {color:#d3d5d080}
+:root .VoiceToggleIconCtn .SVGIcon_VoiceRoom .Microphone {fill:#b3b5b0}
+:root .OneOnOneVoiceRoomControls {background-color:#5a5d58}
+:root .VoiceToggle {background:#494e49;border:1px solid #3d3d3d}
+:root .VoiceToggle.Active {background-color:#47484780}
+:root .chatWindow .chatHeader {background:linear-gradient(90deg,#5b5e59 80%,#4a4e49 100%)}
+:root .chatWindow .chatHeaderGradient {background:linear-gradient(#9e3e4600 0%,#414141 100%)}
+:root .chatWindow.SingleUserChat .chatHeader {background:#5a5d58}
+:root .chatRoomVoiceChannel.ActiveVoiceChannel .VoiceControlPanelButton .SVGIcon_Button {fill:#b7b9b4}
+:root .MemberListColumn .friend.watchingbroadcast .avatarHolder .avatarStatus {background:#babcb700 linear-gradient(90deg,#babcb7 0% 2px,#babcb700 2px 100%)}
+:root .chatBody .ChatBodyControls {border-bottom:2px solid #5a5d58}
+:root .chatBody .ChatBodyControls .showBothTabs, :root .chatBody .ChatBodyControls .Close {fill:#5a5d58}
+:root .BothChatsDisplayed .chatBody .ChatBodyControls .showBothTabs .SVGIcon_ShowBothChats circle, :root .BothChatsDisplayed .chatBody .ChatBodyControls .showBothTabs .SVGIcon_ShowBothChats polyline {fill:#a6a8a3}
+:root .chatBody .InnerChatTab, :root .chatBody .ChatBodyControls .InnerChatTabs .InnerChatTab {background-color:#4a4e49}
+:root .chatBody .ChatBodyControls .InnerChatTabs .InnerChatTab.Active {background-color:#5a5d58}
+:root .ChatRoomGroupDialog_contents.BothChatsDisplayed .chatBody .InnerChatTab, :root .ChatRoomGroupDialog_contents.BothChatsDisplayed .chatBody .InnerChatTab.Active {background-color:#4a4e49}
+:root .BroadcastChatExpander {background-color:#404040cc}
+:root .inviteAnotherFriendButton {background-color:#424242}
+:root .inviteAnotherFriendButton .SVGIcon_Button {fill:var(--friends-chat-button-icon-fill,#646761)}
+:root .inviteAnotherFriendButton .SVGIcon_Button line {stroke:#646761}
+:root .chatRoomMembers {border-inline-start:1px solid #464646}
+:root .ChatSpeaker.ChatRoomSpeaker .speaker .rankIcon .SVGIcon_Crown, :root .MemberListColumn .friend .rankIcon .SVGIcon_Crown {background:radial-gradient(10px 10px at 70% 60%,#000 0%,#0000 50%,#47484700 100%)}
+:root .MemberListColumn .friendGroup .groupName .groupCountCollapsed {color:#f1f2f0}
+:root .ChatRoomMemberScrollList_List {border-inline-end:6px solid #46464600}
+:root .MemberListColumn.MemberListViewCompact .ChatRoomMemberScrollList_List {border-inline-end:0 solid #46464600}
+:root .chatRoomGroupNavCollapsed .chatRoomTextChannel.ActiveTextChannel:hover {background:linear-gradient(90deg,#5b5e59 0 46px,#5b5e5900 47px,#0000 100%)}
+:root .chatRoomGroupNavCollapsed .chatRoomVoiceChannel:not(.ActiveVoiceChannel):hover .chatRoomVoiceChannelName, :root .chatRoomGroupNavCollapsed .chatRoomTextChannel:hover .chatRoomTextChannelName {background-color:#404040}
+:root .chatRoomGroupNavCollapsed .chatRoomTextChannel.ActiveTextChannel:hover .chatRoomTextChannelName {background-color:#5b5e59}
+:root .chatRoomGroupNavFooter {background-color:#464646}
+:root .chatRoomButton .SVGIcon_Button {fill:var(--friends-chat-button-icon-fill,#949690)}
+:root .inviteAnotherFriendButton .SVGIcon_Button line, :root .chatRoomButton .SVGIcon_Button line {stroke:var(--friends-chat-button-icon-stroke,#949690)}
+:root .chatWindow .chatEntry {background-color:#464646}
+:root .chatWindow .InsetWindowOpen .chatEntry {background-color:#242424}
+:root .chatWindow .InsetWindowOpen .chatEntry .chatEntryControls {border:1px solid #767873}
+:root .VoiceChannelDetails .playingWithLine {border-inline-start:1px solid #9c9e98;border-bottom:1px solid #9c9e98}
+:root .VoiceChannelDetails .playingWithLine {border-color:#8d8f8ac9}
+:root .msg.voiceChannelInvite {color:#a7a9a4}
+:root .isCurrentUser .tradeInviteDismissed {color:#b9bbb6}
+:root .ChatMessageBlock.SingletonMsg .FriendChatTimeStamp {background:linear-gradient(#404040 0% 60%,#40404000 100%)}
+:root .msg .FriendChatTimeStamp {border-top:.5px solid #7e807b40}
+:root .FriendChatTimeStamp.online {color:#90928c;border-color:#7e807b40}
+:root .FriendChatTimeStamp.online.watchingbroadcast {color:#b3b5b0;border-color:#a5a7a240}
+:root .msg.ChatMessageDeleted .filteredURL.bb_removedlink {color:#80827d;border:.5px solid #4a4f49}
+:root .ChatMessageErrorPermissionDeniedAlert .SVGIcon_Lock .topLock {fill:#a7a9a4}
+:root .ChatMessageErrorPermissionDeniedAlert .SVGIcon_Lock .baseLock {stroke:#a7a9a4}
+:root .ChatMessageErrorPermissionDeniedAlert {color:#a7a9a4}
+:root .MultiUserChat .isCurrentUser .msgText {color:#b9bbb6}
+:root .titleBarContainer.ChatTabs {background-color:#444444}
+:root .friendListFooter {background-color:#464646;box-shadow:inset 1px 1px #6366614d}
+:root .friendListCreateChatTestButton:hover {background:#cbcdc8}
+:root .friendlist.collapsed {background-color:#3e3e3e}
+:root .chatTabOpenFriendsList {background-color:#3e3e3e}
+:root .chatTabOpenFriendsList:hover {background-color:#5b5e59}
+:root .addFriendButton .SVGIcon_AddFriend .plusCircle {color:#d9dbd6}
+:root .friendRequestButton .SVGIcon_FriendRequest .friendBodyFull, :root .friendRequestButton .SVGIcon_FriendRequest .friendHead, :root .friendRequestButton .SVGIcon_FriendRequest .friendArm, :root .friendRequestButton .SVGIcon_FriendRequest .friendBody {fill:#a9aba6}
+:root .addFriendButton .SVGIcon_AddFriend .friendHead, :root .addFriendButton .SVGIcon_AddFriend .friendBody {color:#a9aba6}
+:root .friendRequestButton:hover .SVGIcon_FriendRequest .friendHead, :root .friendRequestButton:hover .SVGIcon_FriendRequest .friendArm, :root .friendRequestButton:hover .SVGIcon_FriendRequest .friendBody, :root .friendRequestButton:hover .SVGIcon_FriendRequest .friendBodyFull {fill:#d0d2cd}
+:root .addFriendButton:hover .SVGIcon_AddFriend .friendHead, :root .addFriendButton:hover .SVGIcon_AddFriend .friendBody {color:#d0d2cd}
+:root .friendSettingsButton .SVGIcon_Settings {fill:#a8aaa5}
+:root .friendSettingsButton:hover .SVGIcon_Settings {fill:#dfe1dc}
+:root .friendSettingsButton:active .SVGIcon_Settings {stroke:#fdfdfd}
+:root .friendsListNeedsUpdate .SVGIcon_Reload path {stroke:#464746}
+:root .friendsListNeedsUpdate .SVGIcon_Reload polygon {fill:#464746}
+:root .CloseActiveVoiceWindowConfirmation .furtherDetails {color:#a4a6a1}
+:root .voiceDebugHeader {background-color:#464646}
+:root .popupMenu .popupMenuChoice:hover {background-color:#cbcdc8}
+:root .Page_GroupSettings_General .friend.groupOwnerFriend {background-color:#696b664d}
+:root .mentionDialog {background:#494e49}
+:root .friend.editNickname.nickNamed.online .labelHolder .mediumName:not(.asNickName) {color:#a3a59f}
+:root .ChatGroupSettingsChannels_Row ._DialogRow {color:#d0d2cd;background-color:#595d57}
+:root .quickAccessFriends.emptyQuickAccess .quickAccessFriendsMessageDismiss:hover {background:#91938d}
+:root .quickAccessFriend .clanName {color:#c7c9c4}
+:root .msg.isCurrentUser .TradeOfferInvite {background:radial-gradient(256px 256px at 20% 20%,#62656080 0%,#484b4880 50%,#47484780 100%),#434343}
+:root .TradeOffer_NoteFromFriend {color:#eaebe8}
+:root .chatRoomListContainer {background:radial-gradient(at 20% 30%,#484a47 0%,#494c48 10%,#454545 100%)}
+:root .ToggleGroupChatList .SVGIcon_DoubleArrow polyline {stroke:var(--friends-togglechatlist-arrow-stroke,#d9dbd6)}
+:root .friendsListSectionTitle.chatSectionTitle:hover {background-color:#6f716c}
+:root .voiceRoomDragBar .Grip {background-color:#7f817c}
+:root .voiceRoomDragBar:active .Grip {background-color:#a4a6a1}
+:root .ChatRoomListGroupItem.expanded {background-color:#525751}
+:root .ChatRoomListGroupItem .chatRoomVoiceChannel {border-color:#86888300}
+:root .ChatRoomListGroupItem:hover .ChatRoomListGroupItem {background-color:#52575180}
+:root .ChatRoomListGroupItem .openGroupButton .SVGIcon_DoubleArrow polyline {stroke:var(--friends-open-group-arrow-stroke,#696b66)}
+:root .ChatRoomListGroupItem .openGroupButton:hover {background-color:#696b66}
+:root .ChatRoomListGroupItem.ShowAllChannels .detailsView {border-bottom:.5px solid #61645e80}
+:root .ChatRoomListGroupItem:hover .ChatRoomListGroupItem_header {background-color:#52575180}
+:root .ChatRoomListGroupItem .membersInVoice .SVGIcon_VoiceRoom .Bubble {stroke:#989a9466}
+:root .ChatRoomListGroupItem .membersInVoice .voiceChatGroup {background-color:#686a65}
+:root .contextVoiceInvite {color:#cccec9}
+:root .contextVoiceInvite:hover {background:#7c7e79 radial-gradient(100% 132px at 24px 10px,#7af55b80 0%,#7af55b42 25%,#7af55b38 34%,#7af55b1a 50%,#7af55b00 70%)}
+:root .ChatRoomListGroupItem.HasLinkedBroadcast .SVGIcon_SteamTV .logoBG {fill:#474847;stroke:#484b48}
+:root .ChatRoomListGroupItem.HasLinkedBroadcast .steamTVSubtitle {color:#b4b6b1}
+:root .InlineVolume.Muted .DialogSlider_Grabber, :root .InlineVolume.Muted .DialogSlider_Value {background:linear-gradient(#555658 0%,#62645f 80%)}
+:root .InlineVolume.Muted .DialogSlider_Container:hover .DialogSlider_Grabber {background:linear-gradient(#a0a29c 0%,#777974 80%)}
+:root :not(.friendInviteContainer) .online .ContextMenuButton .SVGIcon_DownArrowContextMenu {fill:#a3a59f}
+:root .VoiceRoomChatWindow {background-color:#4a4e49;border:1px solid #767873}
+:root .VoiceRoomChatTitle {background-color:#83857f}
+:root .VoiceChatTextChannelDesc {background:linear-gradient(#494d48cc 0%,#494d4880 50%,#494d4800 100%)}
+:root .chatRoomGroupHeader {border-bottom:1px solid #383838bf}
+:root .chatRoomGroupHeader .broadcastInfoContainer {background-color:#a5a7a24d;border:1px solid #9fa19b4d}
+:root .chatRoomGroupHeader .broadcastInfoContainer .broadcastDetails .nowWatching {color:#bec0bb}
+:root .chatRoomGroupHeader .broadcastInfoContainer .thumbnail {border:1px solid #a5a7a2}
+:root .chatRoomGroupHeader .broadcastInfoContainer:hover .thumbnail, :root .chatRoomGroupHeader .broadcastInfoContainer:hover {background-color:#a5a7a266;border:1px solid #9fa19bb3}
+:root .ChatRoomGroupAvatar {background:radial-gradient(150% 150% at 50% 30%,#747671 0%,#6c6e69 20%,#454545 50%,#3e3e3e 100%);border:2px solid #787a75}
+:root .ChatMessageInvite .inviteURLLinkDesc {color:#d3d5d0bf}
+:root .ChatMessageInvite .inviteURLLink {color:#d3d5d080;border:1px solid #c2c4bf1a}
+:root .ChatRoomGroupAvatar_initials {color:#989a94;background:-webkit-linear-gradient(#fff,#b1b3ae)}
+:root .chatRoomGroupHeaderTagline {color:#aaaca7}
+:root .chatRoomVoiceChannel {border:.5px solid #61645e80}
+:root .chatRoomVoiceChannel:not(.ActiveVoiceChannel):hover {background-color:#383838}
+:root .ChatRoomListGroupItemChatRooms .chatRoomVoiceChannel:not(.ActiveVoiceChannel):hover {background-color:#38383880}
+:root .chatRoomVoiceChannel.ActiveVoiceChannel {background-color:#5b5e59}
+:root .chatRoomVoiceChannelsGroup, :root .chatRoomTextChannelsGroup {color:#989a94}
+:root .ChatRoomAddRoomBtn .SVGIcon_PlusCircle {stroke:#acaea9}
+:root .VoiceToggleIconCtn .SVGIcon_VoiceRoom .AudioLines {fill:#b3b5b0}
+:root .chatRoomVoiceChannel .chatRoomTextChannel .chatRoomTextChannelIcon {color:#989a94}
+:root .chatRoomTextChannel.ActiveTextChannel {background-color:#5b5e59}
+:root .chatRoomVoiceChannel .ActiveTextChannel .chatRoomTextChannelName {background:linear-gradient(270deg,#4a4e49 0% 22px,#61645e 44px);border-top:1px solid #858781;border-bottom:1px solid #858781}
+:root .chatRoomTextChannelName.IsCommonsChannel {color:#a7a9a4}
+:root .chatRoomTextChannel:hover .chatRoomTextChannelName.IsCommonsChannel {color:#fdfdfd}
+:root .chatRoomGroupHBar {background-color:#8b8d888e}
+:root .dropGroupInviteDialog .movingArrow polyline {stroke:#c4b550}
+:root .FriendPicker_ChosenFriend span {color:var(--friends-picker-chosen-name-color,#f6f7f5)}
+:root .FriendPicker_SuggestedFriend.Hover {background:#4e534d}
+:root .ChatRoomGroupOGGAvatar {border:1px solid #787a75}
+:root .ChatRoomMultiFriendAvatar {border:2px solid #787a75}
+:root ._DialogSection.pushToTalkSection .PPTSoundOption:hover {color:#f6f7f5}
+:root .voiceMicTestContainer {background-color:#696b664d}
+:root ._DialogSection.pushToTalkSection .pushToKeyAssignContainer .DialogButton, :root ._DialogSection.pushToTalkSection .pushtoTalkKeyAssignContainer .DialogButton {outline:2px solid #c4b55000}
+:root ._DialogSection.pushToTalkSection .pushToKeyAssignContainer .DialogButton.capturingKey, :root ._DialogSection.pushToTalkSection .pushtoTalkKeyAssignContainer .DialogButton.capturingKey {outline:2px solid #c4b550}
+:root .FriendsSettingsNotificationRow {color:#f6f7f5;background-color:#696b664d}
+:root .FriendsSettingsFlashSection_ButtonRow {background-color:#696b664d}
+:root .Page_GroupSettings_Permissions .DialogToggleField.Disabled .DialogToggle_Label, :root .Page_GroupSettings_Permissions .Disabled .DialogToggleField_Option.Active {color:#f6f7f5}
+:root button.DialogButton.roleButton.owner:disabled {background-color:#595d57}
+:root button.DialogButton.createNewRoleButton svg {stroke:#c4b550}
+:root .BothChatsSeperator {background-color:#383838}
+:root .FriendChatBroadcastDetails {color:#dbddd8}
+:root .DesktopUI .Wiz-i55HhCg- .ARnFW3zDlAA- {color:#f6f7f5;background-color:#5d605b80}
+:root .DesktopUI .Wiz-i55HhCg- .ARnFW3zDlAA-:hover {background:#6c6e69}
+:root button.DialogButton.RXpLhoxwcNE-:hover, :root button.DialogButton.RXpLhoxwcNE-:active:hover, :root button.DialogButton.RXpLhoxwcNE-:active, :root button.DialogButton.RXpLhoxwcNE-.RXpLhoxwcNE- {color:#d1d3ce;background-color:#47484770}
+:root button.g17Ur8b3VkI-.DialogButton, :root button.g17Ur8b3VkI-.DialogButton:enabled:active {background:#474847}
+:root .yayQUvZlsGE- .z4fNsCaK-Mc- .DialogInput_Wrapper .DialogTextInputBase:hover {background:#404040}
+:root .yayQUvZlsGE- .z4fNsCaK-Mc- .DialogInput_Wrapper .DialogTextInputBase.Focusable:focus {color:#2c2c2c}
+:root .RyboHMgwn9g-.yMYyx7RJJc8- ._DialogInputContainer {background-color:#7b7d78}
+:root .RyboHMgwn9g- ._DialogInputContainer {background-color:#72746f}
+:root .c6sT1yGXMTI- ._DialogInputContainer {background:#72746f}
+:root .jMO7czlJARs- .S-tynbigxQA- .DialogTextInputBase {border-bottom:1px solid #4e534d}
+:root .jMO7czlJARs- .S-tynbigxQA- .DialogTextInputBase:hover {background-color:#414141}
+:root .Y-UitQZyw1I->div.DesktopUI, :root .DesktopUI .Y-UitQZyw1I->div {background:#636661!important}
+:root .Y-UitQZyw1I- .v-diYmvQeTY-.DesktopUI, :root .DesktopUI .Y-UitQZyw1I- .v-diYmvQeTY- {color:#f1f2f0}
+:root .Y-UitQZyw1I- .v-diYmvQeTY-:focus.DesktopUI, :root .DesktopUI .Y-UitQZyw1I- .v-diYmvQeTY-:focus {color:#636661;background:#dcded9}
+:root button._0MmUrot5OVQ-._0MmUrot5OVQ-.DialogButton {background-color:#474847}
+:root .AFvb3dK6g7Q- .DialogBody .fqjqqn6XBRA- .fucLZvWWwuA- .MB3autfv7N4- {color:#d1d3ce}
+:root .AFvb3dK6g7Q- .DialogBody .fqjqqn6XBRA- .fucLZvWWwuA- .J3td3YPloCo- {color:#f1f2f0}
+:root .DesktopUI .O9BWEAwGdk4- {color:#d1d3ce}
+:root .DesktopUI .O9BWEAwGdk4- .wKvQpk8PWZk- {border:1px solid #2c2c2c80}
+:root .lccuG5f-u18-.DesktopUI .DialogDropDown:hover, :root .DesktopUI .lccuG5f-u18- .DialogDropDown:hover {background:#6c6e69}
+:root .DesktopUI ._3ZGAogR97jc- .DialogToggle_Label {color:#f1f2f0}
+:root .DesktopUI .hDpsquVqI7U- {background:linear-gradient(126deg,#525751 4.36%,#474847 93.41%)}
+:root .DesktopUI .OTYVuJUC6q4-.Download, :root .DesktopUI .OTYVuJUC6q4-.Update, :root .DesktopUI .OTYVuJUC6q4-.PreLoad, :root .DesktopUI .OTYVuJUC6q4-.Resume, :root .DesktopUI .OTYVuJUC6q4-.Pause, :root .DesktopUI .OTYVuJUC6q4-.BorrowApp, :root .DesktopUI .OTYVuJUC6q4-.Stop, :root .DesktopUI .OTYVuJUC6q4-.Cancel, :root .DesktopUI .OTYVuJUC6q4-.Install, :root .DesktopUI .OTYVuJUC6q4-.PurchaseApp {background:linear-gradient(-45deg,#7b7d78 8%,#7b7d78 90%)}
+:root .DesktopUI .OTYVuJUC6q4-.Download:hover, :root .DesktopUI .OTYVuJUC6q4-.Download:focus, :root .DesktopUI .OTYVuJUC6q4-.Update:hover, :root .DesktopUI .OTYVuJUC6q4-.Update:focus, :root .DesktopUI .OTYVuJUC6q4-.PreLoad:hover, :root .DesktopUI .OTYVuJUC6q4-.PreLoad:focus, :root .DesktopUI .OTYVuJUC6q4-.Resume:hover, :root .DesktopUI .OTYVuJUC6q4-.Resume:focus, :root .DesktopUI .OTYVuJUC6q4-.Pause:hover, :root .DesktopUI .OTYVuJUC6q4-.Pause:focus, :root .DesktopUI .OTYVuJUC6q4-.BorrowApp:hover, :root .DesktopUI .OTYVuJUC6q4-.BorrowApp:focus, :root .DesktopUI .OTYVuJUC6q4-.Stop:hover, :root .DesktopUI .OTYVuJUC6q4-.Stop:focus, :root .DesktopUI .OTYVuJUC6q4-.Cancel:hover, :root .DesktopUI .OTYVuJUC6q4-.Cancel:focus, :root .DesktopUI .OTYVuJUC6q4-.Install:hover, :root .DesktopUI .OTYVuJUC6q4-.Install:focus, :root .DesktopUI .OTYVuJUC6q4-.PurchaseApp:hover, :root .DesktopUI .OTYVuJUC6q4-.PurchaseApp:focus {background:linear-gradient(-45deg,#7b7d78 8%,#7b7d78 90%)}
+:root button.DialogButton.d3J8HVSgp8Y- {color:#b0b2ad}
+:root button.DialogButton.d3J8HVSgp8Y-.yD4-wabA4l0-:hover {background-color:#8b8d875b}
+:root button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY-:hover {background-color:#8b8d875b}
+:root button.DialogButton.d3J8HVSgp8Y-.vlfYYfbfWRY-:hover {background-color:#8b8d875b}
+:root button.DialogButton.d3J8HVSgp8Y-.SabBo1TmEr4- {color:#dee0db;background-color:#8b8d871a}
+:root button.DialogButton.d3J8HVSgp8Y-.SabBo1TmEr4-:hover {background-color:#8b8d875b}
+:root button.DialogButton._9hyz-9vyZWQ- {background-color:#c0c2bd24}
+:root button.DialogButton._9hyz-9vyZWQ-:hover {background-color:#d7d9d442}
+:root .DesktopUI .ZLajUQluJY0- {background:#232323;border:1px solid #2c2c2c}
+:root ._8nkZDLFBrKw- .DialogButton:hover {color:#2c2c2c}
+:root .pEEaBazD5iw- ._8wLjaxcCiKw- .y0GDEmtb8TA- .bZdRWQC1qog-.DialogButton {background-color:#7b7d78}
+:root ._8jrX85q9C0g- .DialogBody .DialogBodyText .og8-oRO1fEg- .rA50GpNmQL0- {background-color:#636661}
+:root ._8jrX85q9C0g- .DialogBody .DialogBodyText .og8-oRO1fEg- .rA50GpNmQL0-.DesktopUI, :root .DesktopUI ._8jrX85q9C0g- .DialogBody .DialogBodyText .og8-oRO1fEg- .rA50GpNmQL0- {background:#474847}
+:root ._8jrX85q9C0g- .DialogBody .DialogBodyText .og8-oRO1fEg- .rA50GpNmQL0- .Bsxl8IYhsBo- {color:#f1f2f0}
+:root .GWoTl7XqUdw- .qpvu2cGFiSY- .DialogCheckbox {background:#636661}
+:root .GWoTl7XqUdw- .lKEFAr8Gjoc-:hover .DialogCheckbox {background:#898b86}
+:root .GWoTl7XqUdw- .uELqGzV-xn4- .P1tB3G7Elh0- svg.DesktopUI, :root .DesktopUI .GWoTl7XqUdw- .uELqGzV-xn4- .P1tB3G7Elh0- svg {color:var(--library-contentmanagement-applink-icon-color,#b2b4af)}
+:root .pmgBBAjPnoA-.DialogButton {color:#9a9c97}
+:root .pmgBBAjPnoA-.DialogButton.DesktopUI, :root .DesktopUI .pmgBBAjPnoA-.DialogButton {background-color:#5d605b80}
+:root .pmgBBAjPnoA-.DialogButton._6Nhp5MR9AA0- {background-color:#686a65}
+:root .pmgBBAjPnoA-.DialogButton._6Nhp5MR9AA0-:hover {background:#898b86}
+:root .ThjtpFZ-4nw-.DesktopUI, :root .DesktopUI .ThjtpFZ-4nw- {color:#f1f2f0}
+:root .aLCVyKOVeOA-.aLCVyKOVeOA-.DesktopUI, :root .DesktopUI .aLCVyKOVeOA-.aLCVyKOVeOA- {color:#b2b4af}
+:root .cQtehVA8Y1k- button.DialogButton {color:#c4b550;background-color:#5d605b80}
+:root .cQtehVA8Y1k- button.DialogButton:hover {background:#6c6e69}
+:root .sdAv22MJO9o-.DesktopUI, :root .DesktopUI .sdAv22MJO9o- {background-color:#5d605b80}
+:root .XLOnFhzOwb0-.DesktopUI, :root .DesktopUI .XLOnFhzOwb0- {color:#f6f7f5;background-color:#5d605b80}
+:root .mrLdX-Ov09I-.DesktopUI, :root .DesktopUI .mrLdX-Ov09I- {color:#b2b4af}
+:root .HkBmDBsdm70-.DesktopUI, :root .DesktopUI .HkBmDBsdm70-, :root .PXqW0m5gUxY-.DesktopUI, :root .DesktopUI .PXqW0m5gUxY- {color:#f1f2f0}
+:root .vCt9tDip4fg-.DesktopUI, :root .DesktopUI .vCt9tDip4fg- {color:#b2b4af}
+:root .w1DYotb7zY4-.DesktopUI, :root .DesktopUI .w1DYotb7zY4- {color:#c4b550}
+:root .Jt-Se-c8I-4- .DialogDropDown:hover {background:#6c6e69}
+:root .DialogBody .PXqW0m5gUxY- {color:#f1f2f0}
+:root ._3L2aCcDqMvY-._3L2aCcDqMvY-.DialogButton:enabled {background:#636661}
+:root ._3L2aCcDqMvY-._3L2aCcDqMvY-:hover.DialogButton:enabled {background:#898b86}
+:root .JrWOCrOivs0- ._7857uPIMnqs-.DialogButton:enabled {background:#636661}
+:root .JrWOCrOivs0-:hover ._7857uPIMnqs-.DialogButton:enabled {background:#898b86}
+:root .JrWOCrOivs0-:hover ._7857uPIMnqs-.DialogButton:enabled:hover {background:#a4a6a1}
+:root .JrWOCrOivs0-.siWAbdBaY88- ._7857uPIMnqs-.DialogButton:enabled {background:linear-gradient(314.13deg,#7b7d78 -22.81%,#7b7d78 119.67%) 25%/330% 100%}
+:root .JrWOCrOivs0-.siWAbdBaY88- ._7857uPIMnqs-.DialogButton:enabled:hover, :root .JrWOCrOivs0-.siWAbdBaY88- ._7857uPIMnqs-.DialogButton:enabled:focus {background:linear-gradient(314.13deg,#7b7d78 -22.81%,#7b7d78 119.67%) 0%/330% 100%}
+:root .JrWOCrOivs0-.siWAbdBaY88- ._7857uPIMnqs-.DialogButton:enabled._3t-FylJkqbw-:hover {background:#a4a6a1}
+:root .JrWOCrOivs0-.siWAbdBaY88- ._3t-FylJkqbw-.DialogButton:enabled {background:#898b86}
+:root .dRzpcGhHR1M-.dRzpcGhHR1M-.DialogButton:enabled {color:#f1f2f0;background:#636661}
+:root .-RwMs73Mz64- .UKRxXJKPRQ4- svg:not(.SVGIcon_FriendIcon) {color:#ffffff}
+:root .azDZZPJm-Gk- .DialogBody .DialogBodyText .PgJHLdaCdnM- .Ix43I9Uh-sM- {background-color:#636661}
+:root .azDZZPJm-Gk- .DialogBody .DialogBodyText .PgJHLdaCdnM- .Ix43I9Uh-sM-.DesktopUI, :root .DesktopUI .azDZZPJm-Gk- .DialogBody .DialogBodyText .PgJHLdaCdnM- .Ix43I9Uh-sM- {background:#474847}
+:root .azDZZPJm-Gk- .DialogBody .DialogBodyText .PgJHLdaCdnM- .Ix43I9Uh-sM- ._16cCO2VPXRc- {color:#f1f2f0}
+:root .c7Kc3xCqHp0- button.DialogButton._2DcaD1gr7MY-.zJ7RhzoXoEM-:enabled {background:linear-gradient(90deg,#7b7d78 0%,#7b7d78 60%) 25%/440% 100%}
+:root .c7Kc3xCqHp0- button.DialogButton._2DcaD1gr7MY-.zJ7RhzoXoEM-:enabled:hover {background:linear-gradient(90deg,#7b7d78 0%,#7b7d78 60%) 0%/440% 100%}
+:root ._1aTbdZ-82Bw- button.DialogButton.GSJHi81wXK0- {background-color:#7b7d78}
+:root button.DialogButton.uovoG-49-aA-.LayGdJxtj74- {outline:2px solid #c4b550}
+:root .DesktopUI .JZOtoRuE4jA- .DialogToggle_Label {color:#f1f2f0}
+:root .DesktopUI ._3qcUEo6mp88-.kLNUV1Phcew- {color:#f1f2f0}
+:root .DesktopUI .-L1rZRFyJLA- {background:#636661}
+:root .DesktopUI .-L1rZRFyJLA-:hover {background:#898b86}
+:root .DesktopUI .-L1rZRFyJLA-.VWhP9TyH8qM- {background:#7b7d78}
+:root .DesktopUI ._6GBp4WGks6g- {color:#d1d3ce}
+:root .KxUGCcjKvz4- .a7HNq2bJ93I- .pXztbi3PH2c-.DialogCheckbox {border:.5px solid #636661}
+:root .iVaOAVx7gaM-.DesktopUI .DialogDropDown:hover, :root .DesktopUI .iVaOAVx7gaM- .DialogDropDown:hover {background:#6c6e69}
+:root .DialogContent.zrMrGRCCq7E- {background:linear-gradient(to bottom right,#9ea09a,#636560)}
+:root .eEyAzyXoyfA- .S1sm-CydlyA- .DialogInput_Wrapper .DialogTextInputBase:hover {background:#404040}
+:root .mT9IdiktM58-.mT9IdiktM58- ._DialogInputContainer {background:#9b9d97!important}
+:root .mT9IdiktM58-.mT9IdiktM58- ._DialogInputContainer {border-inline-start:1px solid #d4d6d1}
+:root .mT9IdiktM58-.mT9IdiktM58- ._DialogInputContainer::-webkit-scrollbar-thumb:hover {background-color:#838580}
+:root .DesktopUI .mT9IdiktM58-.mT9IdiktM58- ._DialogInputContainer {background:#636661!important}
+:root .DesktopUI .mT9IdiktM58-.mT9IdiktM58- ._DialogInputContainer {color:#f1f2f0}
+:root .DesktopUI .mT9IdiktM58-.mT9IdiktM58- .-Q70IKhkxYU-:focus {color:#636661;background:#dcded9}
+:root .Y7fhFin9vbI- .J9eok4bFebo- .chR7xVtjBjc-.DialogButton, :root .Y7fhFin9vbI- .J9eok4bFebo- .yxXpW1weI5M-.DialogButton, :root .Y7fhFin9vbI- .J9eok4bFebo- .bc372Gr1Na4-.DialogButton {color:#d1d3ce}
+:root .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary {background:#7b7d78}
+:root .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary:hover {background:#7b7d78}
+:root .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary:enabled:active, :root .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary:enabled:hover:active {background:#82847e}
+:root button.m6hFwQSjc5s-.DialogButton, :root button.m6hFwQSjc5s-.DialogButton:enabled:active {background:#474847}
+:root button.m6hFwQSjc5s-.DialogButton.q8HrfRYxMxg-, :root button.m6hFwQSjc5s-.DialogButton:enabled:active.q8HrfRYxMxg- {outline:2px solid #c4b550}
+:root ._2udqjZxUYZ8-._2udqjZxUYZ8-:not(._0-8GW921QBc-) .DialogDropDown:hover, :root ._2udqjZxUYZ8-:not(._0-8GW921QBc-) ._2udqjZxUYZ8- .DialogDropDown:hover {background:#6c6e69}
+:root ._2udqjZxUYZ8- .DialogBody {color:#b2b4af}
+:root ._2udqjZxUYZ8- .DialogBody::-webkit-scrollbar-thumb {background-color:#636661}
+:root ._2udqjZxUYZ8- .DialogBody::-webkit-scrollbar-thumb:hover {background-color:#6c6e69}
+:root ._2udqjZxUYZ8- .DialogBody .HAhHos-QmYs- {border-top:1px solid #5d605b80}
+:root ._2udqjZxUYZ8- .DialogBody .XFZzei7uqFw- {color:#c4b550}
+:root ._2udqjZxUYZ8- .DialogBody .HBOea35fIZU- {color:#b2b4af}
+:root ._2udqjZxUYZ8- .DialogBody .gMHovI1tt48-:hover {color:#f6f7f5}
+:root ._2udqjZxUYZ8- .DialogBody .Hz0kfNgBexQ- {background-color:#5d605b33}
+:root ._2udqjZxUYZ8- .DialogBody .Hz0kfNgBexQ- .NknO1sRfZe0- .gIYZ7qOenbg-._5qe2YdcniMo- {background-color:#7b7d78}
+:root ._2udqjZxUYZ8- .DialogBody .Hz0kfNgBexQ- .dkunpVURwA8- {color:#f6f7f5}
+:root ._2udqjZxUYZ8- .DialogBody ._3kKLl3QpdkA- {background:#474847;border:1px solid #2c2c2c}
+:root ._2udqjZxUYZ8- .DialogBody ._3kKLl3QpdkA-::-webkit-scrollbar-thumb {background-color:#636661}
+:root ._2udqjZxUYZ8- .DialogBody ._3kKLl3QpdkA-::-webkit-scrollbar-thumb:hover {background-color:#6c6e69}
+:root ._2udqjZxUYZ8- .DialogBody ._3kKLl3QpdkA- .-gPAsiRrZdw- {background:#636661}
+:root ._2udqjZxUYZ8- .DialogBody ._3kKLl3QpdkA- .-gPAsiRrZdw-:hover {color:#d1d3ce;background:#6c6e69}
+:root ._2udqjZxUYZ8- .DialogBody ._3kKLl3QpdkA- .jdXU-D7mYck- {color:#f6f7f5}
+:root ._2udqjZxUYZ8- .DialogBody .X1ChXI1mIQg- {background:#636661}
+:root ._2udqjZxUYZ8- .DialogBody .m6hn22gN-Zw- {border:1px solid #2c2c2c}
+:root ._2udqjZxUYZ8- .DialogBody .m6hn22gN-Zw-::-webkit-scrollbar-thumb {background-color:#636661}
+:root ._2udqjZxUYZ8- .DialogBody .m6hn22gN-Zw-::-webkit-scrollbar-thumb:hover {background-color:#6c6e69}
+:root ._2udqjZxUYZ8- .DialogBody .m6hn22gN-Zw- ._5riNLTXRS8c-._3n8qv50zegQ- {background-color:#474847}
+:root ._2udqjZxUYZ8- .DialogBody .m6hn22gN-Zw- ._5riNLTXRS8c-.iDc5vJOihH4- {background-color:#4a4f49}
+:root ._2udqjZxUYZ8- .DialogBody .m6hn22gN-Zw- ._5riNLTXRS8c-.CJynx1dCb34- .nH9IZR2K0pI- {border-left:3px solid #c4b550}
+:root ._2udqjZxUYZ8- .DialogBody .yKYJFdL0w4Q- {color:#f6f7f5}
+:root ._2udqjZxUYZ8- .DialogBody .LOBmvRY8yhE- .QrVCmqff7sI- {border:1px solid #2c2c2c}
+:root ._2udqjZxUYZ8- .DialogBody .LOBmvRY8yhE- .QrVCmqff7sI-::-webkit-scrollbar-thumb {background-color:#636661}
+:root ._2udqjZxUYZ8- .DialogBody .LOBmvRY8yhE- .QrVCmqff7sI-::-webkit-scrollbar-thumb:hover {background-color:#6c6e69}
+:root ._2udqjZxUYZ8- .DialogBody .LOBmvRY8yhE- .r1D-exBStKs- {background:#474847}
+:root ._2udqjZxUYZ8- .DialogBody .LOBmvRY8yhE- .r1D-exBStKs- .SY8aLLAi3U0- {background:#636661}
+:root ._2udqjZxUYZ8- .DialogBody .LOBmvRY8yhE- .r1D-exBStKs- .uhol1Ey8e4k- {color:#f6f7f5}
+:root ._2udqjZxUYZ8- .DialogBody .LOBmvRY8yhE- .r1D-exBStKs- .uhol1Ey8e4k- .z4Y20GxoSPk- .KTJaOtfvFek- {background-color:#636661}
+:root .broadcastChatContainer {background-color:#5b5e59}
+:root .ToggleBroadcastChat {background-color:#a7a9a4}
+:root .BroadcastChat {background-color:#464646}
+:root .BroadcastButton.WatchWithFriends .SVGIcon_Viewers .frontGuy {fill:#eaebe8}
+:root .BroadcastChatDivider {background-color:#535752;border:.5px solid #2b2b2b}
+:root .TheaterMode .BroadcastChatDivider {background-color:#292929}
+:root .TheaterMode .BroadcastChatDivider:hover, :root .BroadcastChatDivider:hover {background-color:#656762}
+:root button.DialogButton {color:#f6f7f5;background:#636661 99% 1%/300% 300%}
+:root .DialogBody a {color:#c4b550}
+:root .DialogBody a:hover {color:#c4b550}
+:root .DeckVerifiedModalDialogClient .DialogContent._DialogLayout, :root .DeckVerifiedModalDialog .DialogContent._DialogLayout {border:2px solid #474847;background:#2c2c2c!important}
+:root .DialogContent, :root .DialogContentTransition {background:radial-gradient(circle at 0 0,#6f716c66 0%,#70726d00 60%),#474847}
+:root .SettingsDialogSubHeader {color:#f1f2f0}
+:root .DialogHeaderSubtitle {color:#a1a39d}
+:root .DialogHighlight {color:#c4b550}
+:root .DialogBodyText {color:#c9cbc6}
+:root .DialogBodyText p a {color:#c9cbc6}
+:root .DialogLabel, :root .DialogLabelStrong {color:#c9cbc6}
+:root .disabled .DialogLabelStrong .DialogLabel, :root .disabled .DialogLabel.DialogLabelStrong {color:#686a65}
+:root .DialogHBar {background:linear-gradient(90deg,#5b5e59 0%,#656762 20%,#5b5e59 100%)}
+:root ._DialogRow._DialogRowBackground {background:linear-gradient(90deg,#595d57,#595d57)}
+:root .DialogTextInputBase, :root ._DialogInputContainer {color:#f6f7f5;background:#5d605b80}
+:root .DialogTextInputBase:focus, :root .DialogTextInputBase:focus-within {background:#696b6699}
+:root .DialogTextInputBase:not(:disabled):hover {background:#696b6699}
+:root .DesktopUI .DialogTextInputBase:focus, :root .DialogTextInputBase:focus-within {background:#474847}
+:root .DialogTextInputBase:disabled:hover {background:#696b664d}
+:root .DialogTextInputBase.inviteURLLink {background:#4d524c;border:.5px inset #aaaca766}
+:root button.DialogButton.Primary {background:linear-gradient(90deg,#7b7d78 0%,#7b7d78 60%) 25%/330% 100%}
+:root button.DialogButton:enabled:active, :root button.DialogButton:enabled:active:hover {background:#5c5f5a}
+:root button.DialogButton.Primary:hover {background:linear-gradient(90deg,#7b7d78 0%,#7b7d78 60%) 0%/330% 100%}
+:root button.DialogButton.Primary:enabled:active, :root button.DialogButton.Primary:enabled:hover:active {background:linear-gradient(90deg,#7b7d78 0%,#7b7d78 60%) 40%}
+:root button.DialogButton:hover {background:#6c6e69}
+:root button.DialogButton:disabled, :root button.DialogButton:disabled:hover, :root button.DialogButton.Disabled, :root button.DialogButton.Disabled:hover {color:#7d7f7a;background:#62645f59}
+:root .DialogToggleField_Control {color:#f6f7f580;background:#5c5f5a}
+:root .DialogToggleField_Option:hover:not(.Active) {background:#6c6e69}
+:root .Disabled .DialogToggleField_Option.Active, :root .Disabled .DialogToggleField_Option.Off.Active {background-color:#696b66}
+:root .DialogToggle_Description {color:#b9bbb6}
+:root .DialogToggleField_Option.Active {color:#f6f7f5;background:#7b7d78}
+:root .DialogToggleField_Option.Off.Active {color:#f6f7f5;background:#838580}
+:root .DialogDropDown_Arrow .SVGIcon_DownArrowContextMenu {fill:#c4b550}
+:root .DialogSlider_Slider {background:#434343;border:4px solid #494c48}
+:root .DialogSlider_Value {background:linear-gradient(#7b7d78 0%,#7b7d78 80%)}
+:root .DialogSlider_Grabber {background:linear-gradient(#7b7d78 0%,#7b7d78 80%)}
+:root .DialogProgressBar_ProgressBarContainer {background:#434343;border:4px solid #494c48}
+:root .DialogProgressBar_Value {background:linear-gradient(#7b7d78 0%,#7b7d78 80%)}
+:root .DialogSpanningTable.BannedUsersTable tr.hoverRow, :root .DialogSpanningTable.InvitedUsersTable tr.hoverRow, :root .DialogSpanningTable.InviteLinksTable tbody tr {background:linear-gradient(90deg,#595d57,#595d57)}
+:root .DialogSpanningTable tr.hoverRow:hover {background-color:#5a5e58}
+:root .DialogRoundCheckboxField_Control {background-color:#464746}
+:root .DialogRoundCheckboxField_Container:hover .DialogRoundCheckboxField_OuterCircle {background-color:#404040}
+:root .DialogRoundCheckboxField_Control .DialogRoundCheckboxField_InnerCircle {background:linear-gradient(#7b7d78 0%,#7b7d78 80%);box-shadow:0 0 8px #c4b55080}
+:root .DialogBodyNotificationBar {color:#c4b550}
+:root .DialogBodyNotificationBar .SVGIcon_Lock .topLock {fill:#c4b550}
+:root .DialogBodyNotificationBar .SVGIcon_Lock .baseLock {stroke:#c4b550}
+:root .DesktopUI .title-area-icon:hover, :root .friendsui-container .title-area-icon:hover {background:#636661}
+:root .DeckVerifiedModalDialog .Z8zypUObkYE-:before, :root .DeckVerifiedModalDialogClient .Z8zypUObkYE-:before {background:linear-gradient(#2c2c2c,#0000)}
+:root .DeckVerifiedModalDialog .Z8zypUObkYE-:after, :root .DeckVerifiedModalDialogClient .Z8zypUObkYE-:after {background:linear-gradient(#0000,#2c2c2c)}
+:root .DialogCheckbox_Container.LkfujtBIcfQ- {background:#585b56}
+/* ---- shared controls: every window ---- */
+:root{--o9-font:Tahoma,"DejaVu Sans Condensed",Verdana,"Segoe UI",sans-serif;--o9-bold:Verdana,"DejaVu Sans",Tahoma,sans-serif}
+html body,html body button,html body input,html body textarea,html body select,html body [class]{font-family:var(--o9-font)!important;letter-spacing:0}
+html body{background-color:var(--o9-chrome,#464646);color:var(--o9-text,#dee0db)}
+html body *:where(:not([class*="Toggle"]):not([class*="Slider"]):not([class*="Round"]):not([class*="Radio"]):not([class*="Spinner"]):not([class*="Throbber"])){border-radius:0!important}
+:root *{text-shadow:none}
+
+:root ::-webkit-scrollbar{width:17px!important;height:17px!important;background:var(--o9-chrome,#464646)}
+:root ::-webkit-scrollbar-track{display:block!important;background:var(--o9-chrome,#464646)!important}
+:root ::-webkit-scrollbar-thumb,:root div:not(:hover)::-webkit-scrollbar-thumb{background:var(--o9-face,#686a65)!important;border:2px solid var(--o9-chrome,#464646)!important;min-height:24px}
+:root ::-webkit-scrollbar-corner{background:var(--o9-chrome,#464646)!important}
+:root ::-webkit-scrollbar-button:single-button{display:block!important;width:17px;height:17px;background:var(--o9-face,#686a65) no-repeat center/7px 4px;border:2px solid var(--o9-chrome,#464646)}
+:root ::-webkit-scrollbar-button:single-button:vertical:decrement{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 4'%3E%3Cpath d='M0 4 3.5 0 7 4z' fill='%23dee0db'/%3E%3C/svg%3E")}
+:root ::-webkit-scrollbar-button:single-button:vertical:increment{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 4'%3E%3Cpath d='M0 0 3.5 4 7 0z' fill='%23dee0db'/%3E%3C/svg%3E")}
+:root ::-webkit-scrollbar-button:single-button:horizontal{display:none!important}
+
+/* buttons: 1px black outline, flat lighter face, left-aligned label */
+:root body button.DialogButton,:root body .DialogButton,:root body .DialogDropDown{background:var(--o9-button,#7b7d78)!important;color:var(--o9-text,#dee0db)!important;border:1px solid var(--o9-edge,#050702)!important;box-shadow:inset 1px 1px #8b8d88!important;font-size:11px!important;font-weight:400!important;text-align:left;line-height:22px!important;min-height:24px;padding:0 12px!important;transition:none!important}
+:root body .DialogButton:hover:not(:disabled):not(.Disabled),:root body .DialogDropDown:hover{background:#898b86!important;color:#fff!important}
+:root body .DialogButton:active:not(:disabled),:root body .DialogButton:focus-visible{color:var(--o9-accent,#c4b550)!important}
+:root body .DialogButton:disabled,:root body .DialogButton.Disabled{background:var(--o9-face,#686a65)!important;color:#83857f!important;border-color:#4f514c!important;box-shadow:none!important;opacity:1!important}
+:root body .DialogButton svg{max-height:16px}
+:root body .DialogDropDown{padding:2px 24px 2px 8px!important}
+:root body .DialogInput,:root body .DialogTextInputBase,:root body textarea.DialogInput{background-color:var(--o9-well,#252525)!important;color:var(--o9-text,#dee0db)!important;border:1px solid #6f716c!important;box-shadow:none!important;font-size:11px!important}
+:root body .DialogCheckbox{background:var(--o9-well,#252525)!important;border:1px solid var(--o9-edge,#050702)!important;box-shadow:0 0 0 1px var(--o9-face,#686a65)!important}
+:root body .DialogCheckbox .SVGIcon_DialogCheck path{stroke:var(--o9-text,#dee0db)!important}
+:root body .DialogHeader{font-family:var(--o9-bold)!important;font-size:13px!important;line-height:20px!important;font-weight:700!important;color:var(--o9-text,#dee0db)!important;text-transform:none!important}
+:root body .DialogBodyText,:root body .DialogLabel{font-size:11px;line-height:16px;color:var(--o9-text,#dee0db)}
+
+/* popup title bars */
+:root .TitleBar .title-area-highlight,:root .title-area-highlight{background:var(--o9-title,#5a6a50)!important;opacity:1!important}
+:root .title-bar-actions .title-area-icon svg{stroke:#dee0db;fill:#dee0db}
+:root .title-bar-actions .title-area-icon:hover{background:transparent!important}
+:root .title-bar-actions .title-area-icon:hover svg{stroke:#fff}
+:root .ModalDialogPopup .PopupFullWindow::before{content:"";position:absolute;inset:0 0 auto;height:22px;background:var(--o9-title,#5a6a50);border-bottom:1px solid #3c453a;pointer-events:none;z-index:0}
+:root .ModalDialogPopup .PopupFullWindow>*{z-index:1}
+:root .ModalDialogPopup .PopupFullWindow{border:1px solid var(--o9-rim,#686868);box-sizing:border-box;background:var(--o9-chrome,#464646)}
+:root .title-area .title-bar-actions .title-area-icon{width:20px!important;height:20px!important;padding:0!important}
+:root .title-area .title-bar-actions .title-area-icon svg{width:9px!important;height:9px!important}
+:root .ModalDialogPopup .PopupFullWindow::before{z-index:2}
+:root .ModalDialogPopup .PopupFullWindow .TitleBar{z-index:3}
+:root .ModalDialogPopup .DialogContent{background:var(--o9-chrome,#464646)!important}
+:root .ModalDialogPopup .DialogContent_InnerWidth{padding-top:34px!important}
+:root body .DialogToggle_Label{font-size:11px!important}
+:root body .DialogInput{padding:4px 6px!important;line-height:16px!important}
+
+/* classic avatar frames: lime in-game, steel blue online, grey offline */
+:root{--o9-av-in-game:linear-gradient(#b9ee77,#a9d864 45%,#98bd54);--o9-av-online:linear-gradient(#aecae0,#a2b6cb 50%,#8c9eb2);--o9-av-offline:linear-gradient(#5b605c,#4f544f)}
+:root body .avatarHolder.avatarHolder{--av:var(--o9-av-offline);--avw:3px;box-sizing:border-box;padding:var(--avw);background:var(--av);border-radius:3px!important;transform:none!important;box-shadow:0 0 0 1px #0003}
+:root body .friend.online .avatarHolder,:root body .currentUserContainer.online .avatarHolder,:root body .avatarHolder.avatarHolder.online{--av:var(--o9-av-online)}
+:root body .friend.ingame .avatarHolder,:root body .currentUserContainer.ingame .avatarHolder,:root body .avatarHolder.avatarHolder.ingame{--av:var(--o9-av-in-game)}
+:root body .avatarHolder.avatarHolder.offline{--av:var(--o9-av-offline)}
+:root body .avatarHolder.avatarHolder>img.avatar{box-sizing:border-box;width:100%!important;height:100%!important;min-width:0;border:1px solid #0b0f0a!important;border-radius:2px!important;box-shadow:none!important}
+:root body .avatarHolder.avatarHolder>.avatarStatus.avatarStatus{display:none!important}
+:root body .avatarHolder .avatarFrame,:root body .avatarHolder .lgtcHnfBxhs-,:root body .currentUserAvatar .avatarFrame{display:none!important}
+/* very small avatars get a 1px frame */
+:root body .VqBHOVNze5M- .avatarHolder.avatarHolder,:root body .CompactFriendsList .avatarHolder.avatarHolder,:root body .ChatTabsContextMenu .avatarHolder.avatarHolder,:root body .chatTab .avatarHolder.avatarHolder{--avw:1px;border-radius:2px!important}
+:root body .VqBHOVNze5M- .avatarHolder>img.avatar.avatar,:root body .CompactFriendsList .avatarHolder>img.avatar.avatar{border-width:0!important}
+
+/* toasts ("... is now playing"): avatar box followed by a status stripe */
+:root{--o9-av-online-flat:#a2b6cb;--o9-av-in-game-flat:#a9d864}
+:root body .XA47jRZ-kl4-:has(+.ZQ9KB1rwRQg-){--av:var(--o9-av-offline);box-sizing:border-box;padding:3px;border-radius:3px!important;background:var(--av);box-shadow:0 0 0 1px #0003}
+:root body .XA47jRZ-kl4-:has(+.ZQ9KB1rwRQg-:is(.online,.awayOrSnooze)){--av:var(--o9-av-online)}
+:root body .XA47jRZ-kl4-:has(+.ZQ9KB1rwRQg-.ingame){--av:var(--o9-av-in-game)}
+:root body .XA47jRZ-kl4-:has(+.ZQ9KB1rwRQg-)>img{box-sizing:border-box;display:block;width:100%!important;height:100%!important;border:1px solid #0b0f0a;border-radius:2px!important}
+:root body .ZQ9KB1rwRQg-{display:none!important}
+/* hover card: animated avatar and Points Shop frame layers */
+:root body .friendHover .avatarHolder.avatarHolder,:root body .miniProfileHover .avatarHolder.avatarHolder{--avw:3px}
+:root body :is(.friendHover,.miniProfileHover) .lgtcHnfBxhs-{display:none!important}
+:root body :is(.friendHover,.miniProfileHover) .avatarHolder.avatarHolder>:is(video,img){box-sizing:border-box;width:100%!important;height:100%!important;border:1px solid #0b0f0a!important;border-radius:2px!important}
+/* =============================== DROPDOWN MENUS =============================== */
+:root .YdiQsZuXg2E-{background:var(--o9-face,#686a65)!important;border:1px solid var(--o9-edge,#050702)!important;box-shadow:none!important;padding:2px!important}
+:root ._7kRaAK4EOMc-{box-sizing:border-box;font-size:11px!important;line-height:18px!important;padding:1px 16px!important;color:var(--o9-text,#dee0db)!important;background:none!important;text-transform:none!important}
+:root ._7kRaAK4EOMc-:hover{background:var(--o9-select,#2b2d2a)!important;color:var(--o9-accent,#c4b550)!important}
+:root .odv3qL0jKrQ-.W3k-lO8dAVk-{width:auto;height:1px;margin:3px 4px!important;border:0;background:#8b8d88}
+:root .contextMenuItem{font-size:11px!important;line-height:18px!important;padding:1px 14px!important}
+:root .contextMenuItem:hover{background:var(--o9-select,#2b2d2a)!important;color:var(--o9-accent,#c4b550)!important}
+:root .friendsui-container{background:var(--o9-chrome,#464646)}
+:root .friendListHeaderContainer,:root .currentUserContainer{background:var(--o9-title,#5a6a50)!important}
+:root .currentUserContainer .statusHeaderGlow{display:none}
+:root .friendlist,:root .friendlistListContainer,:root .FriendsListContent,:root .chat_main{background:#262626!important}
+:root .friendGroup{border-color:#1d1d1d!important;background:none!important}
+:root .friendGroup .groupName{background:none!important;color:var(--o9-accent,#c4b550)!important;font:700 11px/16px var(--o9-bold)!important;text-transform:uppercase}
+:root .friend{background:#3c3c3e;margin-bottom:1px}
+:root .friend:hover{background:#484849!important}
+:root .chatWindow,:root .chatWindow.SingleUserChat{background:var(--o9-chrome,#464646)!important}
+:root .chatWindow .chatHeader,:root .chatWindow.SingleUserChat .chatHeader{background:#3a3a3a!important}
+:root .chatWindow .chatHeaderGradient{display:none!important}
+:root .chatHistoryScroll,:root .chatHistory,:root .ChatHistoryContainer{background:#242424!important}
+:root .ChatHistoryContainer{border:1px solid #757575;margin:8px;box-sizing:border-box}
+:root .chatEntry{background:var(--o9-chrome,#464646)!important;border:0!important}
+:root .chatEntry textarea,:root .chatTextarea{background:#252525!important;color:var(--o9-text,#dee0db)!important;border:1px solid #070707!important}
+:root .chatTab{background:var(--o9-chrome,#464646)!important;border:1px solid var(--o9-line,#717171)!important;border-bottom:0!important}
+:root .chatTab.active,:root .chatTab.isActive{background:var(--o9-face,#686a65)!important;color:var(--o9-accent,#c4b550)!important}
+:root .ChatMessageBlock .speakerName{font-size:11px!important}
+:root .ChatMessageBlock .msgText{font-size:11px!important;color:#c3c5c0}
+:root .friend,:root .friend [class*="abelHolder"],:root .friend .labelHolder *,:root .currentUserContainer .labelHolder,:root .currentUserContainer .labelHolder *{font-size:11px!important;line-height:15px!important}
+:root .friendGroup .groupName{padding-left:12px!important}

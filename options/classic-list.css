@@ -1,0 +1,32 @@
+/* Library as one full-width table (Games | Status | Update | Metascore | Developer), on Home and with a game selected. Only collection pages use the split view. */
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .uht8-6ZJUF0-{width:100%!important;max-width:none!important;flex:1 1 100%}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .uht8-6ZJUF0-~*{display:none!important}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8-{position:relative}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .OMX-rn-oGME-{display:none}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- ._74kpZ34FrZw-{padding-left:34px!important;justify-content:flex-start}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- ._74kpZ34FrZw- .M0pBDlYp5GI-{flex:none}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- ._74kpZ34FrZw- .RcfQhG7l5pc-{width:auto;flex:none;gap:6px}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- ._74kpZ34FrZw-::after{content:var(--o9-col-status,"Status");position:absolute;left:30%;font:700 11px/23px var(--o9-bold);color:var(--o9-text,#dee0db)}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .jMO7czlJARs-:not(.MjuLYcCqmMY-){position:absolute;top:0;right:12px;width:min(150px,13%);height:23px;margin:0;align-items:center;z-index:2}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .jMO7czlJARs-:not(.MjuLYcCqmMY-) .S-tynbigxQA-,:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .jMO7czlJARs-:not(.MjuLYcCqmMY-) .DialogTextInputBase{min-height:19px!important;height:19px!important}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64- .UKRxXJKPRQ4-{width:100%;max-width:none;padding-left:34px!important;padding-right:71%!important}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64-::after{position:absolute;left:30%;top:0;line-height:26px}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64-.j5MzeD3aTVk-::after{content:var(--o9-ready,"Ready to play")}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64-.yr0yLtxNXf8-::after{content:var(--o9-stream,"Ready to stream")}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64-.GCqm8FcnQTc-::after{content:var(--o9-not-installed,"Not installed")}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64-:has(.MIRPCLiqTN4-)::after{content:none}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64- .MIRPCLiqTN4-{position:absolute;left:30%;top:0;line-height:26px;margin:0!important}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64- .SJL91Yc0gOo-{display:none}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64- .YuhmDn-twd4-{position:static!important}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64-{position:relative}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64-::after,:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .-RwMs73Mz64- .MIRPCLiqTN4-{max-width:19.5%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-cols,:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-hcols{display:block}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-cols>span,:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-hcols>span{position:absolute;top:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-cols>span{line-height:26px}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-hcols>span{font:700 11px/23px var(--o9-bold);color:var(--o9-text,#dee0db)}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-c-upd{left:50%;width:10%}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-c-meta{left:61%;width:10%}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-c-dev{left:72%;right:8px}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-hcols .o9-c-dev{right:calc(min(150px,13%) + 20px)}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-link{cursor:pointer;text-decoration:underline;font-weight:700;color:#fff}
+:root .vkanknXlxnc-:not(:has(.eEyAzyXoyfA-,.Vr1UZJgB-Oc-.BEV02P-kgMM-)) .jsz9DAW75D8- .o9-link:hover{color:var(--o9-accent,#c4b550)}
