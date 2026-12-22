@@ -1,6 +1,12 @@
+"github": {
+    "owner": "Krieger999",
+    "repo_name": "2008-2009-steam"
+},
+"header_image": "https://raw.githubusercontent.com/Krieger999/2008-2009-steam/main/preview.png",
+"splash_image": "https://raw.githubusercontent.com/Krieger999/2008-2009-steam/main/preview.png"
 {
     "name": "Steam Classic 09",
-    "author": "d0scha",
+    "author": "d0scha/Kriger999",
     "description": "2008-2009 olive client look for the current Steam client.",
     "tags": [
         "Retro",
