@@ -1,7 +1,7 @@
 # Steam Classic 09
 
 A Millennium theme that gives the current Steam client its flat olive 2008-2009 look.
-Built against client build 11347972.
+The goal is a total overhaul from the modern look to the older 2008-2009 steam client look.
 
 ## Install
 1. Copy the `steam-classic-09` folder into `Steam/steamui/skins/`.
@@ -28,11 +28,6 @@ greys and finds game rows and achievements by their pictures, so it keeps workin
 - **Skin colour**: *Olive* or *Black*.
 - Individual colours are in `colors.css`.
 
-Status text is English. To translate it, add this to `colors.css`:
-`:root{--o9-col-status:"Status";--o9-ready:"...";--o9-stream:"...";--o9-not-installed:"..."}`
-
 ## After a Steam update
 The client's class names are generated. If an update renames them, parts of the theme revert to
 the stock look until the selectors are updated.
-
-Icons are original drawings. No Valve artwork is included. Not affiliated with Valve.
