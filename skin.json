@@ -1,54 +1,38 @@
-"github": {
-    "owner": "Krieger999",
-    "repo_name": "2008-2009-steam"
-},
-"header_image": "https://raw.githubusercontent.com/Krieger999/2008-2009-steam/main/preview.png",
-"splash_image": "https://raw.githubusercontent.com/Krieger999/2008-2009-steam/main/preview.png"
 {
     "name": "Steam Classic 09",
-    "author": "d0scha/Kriger999",
+    "author": "d0scha (Krieger999)",
     "description": "2008-2009 olive client look for the current Steam client.",
+
+    "github": {
+        "owner": "Krieger999",
+        "repo_name": "2008-2009-steam"
+    },
+
+    "header_image": "https://raw.githubusercontent.com/Krieger999/2008-2009-steam/main/preview.png",
+    "splash_image": "https://raw.githubusercontent.com/Krieger999/2008-2009-steam/main/preview.png",
+
     "tags": [
         "Retro",
         "Classic"
     ],
+
     "version": "1.7.1",
     "Steam-WebKit": "webkit.css",
     "webkitJS": "webkit.js",
     "RootColors": "colors.css",
+
     "UseDefaultPatches": true,
     "Patches": [
-    {
-        "MatchRegexString": ".*",
-        "TargetCss": "avatars.css"
-    },
-    {
-        "MatchRegexString": "^Steam$",
-        "TargetCss": "libraryroot.custom.css",
-        "TargetJs": "libraryroot.custom.js"
-    },
-    {
-        "MatchRegexString": "^OverlayBrowser_Browser$",
-        "TargetCss": "libraryroot.custom.css",
-        "TargetJs": "libraryroot.custom.js"
-    },
-    {
-        "MatchRegexString": "^notificationtoasts_",
-        "TargetCss": "notifications.custom.css"
-    },
-    {
-        "MatchRegexString": ".friendsui-container",
-        "TargetCss": "friends.custom.css",
-        "TargetJs": "friends.custom.js"
-    },
-    {
-        "MatchRegexString": "^Steam Big Picture Mode$",
-        "TargetCss": "bigpicture.custom.css",
-        "TargetJs": "bigpicture.custom.js"
-    }
-],
-"Steam-WebKit": "webkit.css",
+        {
+            "MatchRegexString": ".*",
+            "TargetCss": "avatars.css"
+        },
+        {
+            "MatchRegexString": "^notificationtoasts_",
+            "TargetCss": "notifications.custom.css"
+        }
     ],
+
     "Conditions": {
         "Library layout": {
             "description": "Full-width game table with no side panel, or the normal split view with game pages.",
